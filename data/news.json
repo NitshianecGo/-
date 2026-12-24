@@ -1,12 +1,390 @@
 {
   "project": "Azeroth Pulse",
-  "generated_at": "2026-12-23T19:00:13.354384+00:00",
+  "generated_at": "2026-12-24T00:23:32.206953+00:00",
   "window_days": 5,
   "items_count": 177,
   "sources_checked": 9,
   "feeds_succeeded": 5,
   "ai_summaries_enabled": false,
   "items": [
+    {
+      "title": "MMO Year in Review: The clock strikes Midnight (March 2026) - Massively Overpowered",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBsdDNRNjRkVUxCVE5iUGFlSVRWWTJSWW41X1M3YmwwVFI0MTBoT0duc3RVMXY1Y0hUZ1R4UHN2c201Y2Y3dTN3Z2ZDbnVYTFF1bno1a3QyVk9rTFpuTmF2aHVVUC1sa1dZS1QzbVNWUzFSZW8?oc=5",
+      "summary": "MMO Year in Review: The clock strikes Midnight (March 2026) Massively Overpowered",
+      "source": "https://massivelyop.com",
+      "author": "https://massivelyop.com",
+      "published": "2026-12-23T23:00:36+00:00",
+      "image": "",
+      "images": [],
+      "video_url": "",
+      "category": "community",
+      "game_modes": [
+        "retail"
+      ],
+      "event_date": null,
+      "credibility": "reported",
+      "is_rumor": false,
+      "reddit_score": 0,
+      "reddit_comments": 0,
+      "sources": [
+        "https://massivelyop.com"
+      ],
+      "source_count": 1,
+      "source_links": [
+        {
+          "source": "https://massivelyop.com",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBsdDNRNjRkVUxCVE5iUGFlSVRWWTJSWW41X1M3YmwwVFI0MTBoT0duc3RVMXY1Y0hUZ1R4UHN2c201Y2Y3dTN3Z2ZDbnVYTFF1bno1a3QyVk9rTFpuTmF2aHVVUC1sa1dZS1QzbVNWUzFSZW8?oc=5"
+        }
+      ],
+      "id": "25aea2c49f23",
+      "cluster_id": "25aea2c49f23",
+      "heat_score": 62,
+      "heat_label": "rising"
+    },
+    {
+      "title": "Blizzard teases a 10-player WoW: Forever raid with pirate vibes, GamesRadar+ reports - Digg",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1jU1BFajNUNGhlcXZHZmhYOVpKbUFZWThhOEcwWGtqSDJYcERybG1ieHBtZW5rV04wVWkwZDZBNUtHUDAzSktR?oc=5",
+      "summary": "Blizzard teases a 10-player WoW: Forever raid with pirate vibes, GamesRadar+ reports Digg",
+      "source": "https://digg.com",
+      "author": "https://digg.com",
+      "published": "2026-12-23T22:40:37+00:00",
+      "image": "",
+      "images": [],
+      "video_url": "",
+      "category": "community",
+      "game_modes": [
+        "retail"
+      ],
+      "event_date": null,
+      "credibility": "reported",
+      "is_rumor": false,
+      "reddit_score": 0,
+      "reddit_comments": 0,
+      "sources": [
+        "https://digg.com"
+      ],
+      "source_count": 1,
+      "source_links": [
+        {
+          "source": "https://digg.com",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1jU1BFajNUNGhlcXZHZmhYOVpKbUFZWThhOEcwWGtqSDJYcERybG1ieHBtZW5rV04wVWkwZDZBNUtHUDAzSktR?oc=5"
+        }
+      ],
+      "id": "665d609cd739",
+      "cluster_id": "665d609cd739",
+      "heat_score": 61,
+      "heat_label": "rising"
+    },
+    {
+      "title": "Team Liquid Raid Leader Using AI to Prepare for World of Warcraft: Midnight Race to World First - GameRant",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1VdS1TMTdHb0dzTS03UHJZUjNnRnZSM2xnbXVyY2FhQWw4Q2VOd2hnV2lfUlF6cWxVVjVZZ1RSaUlsZDlIeFh3SUt6RGEwZDNobEF4OGY0OTc4UEtpQkJ1VXhhZHZPdzBIRk81bHR1SHo1aTh1bmcwVQ?oc=5",
+      "summary": "Team Liquid Raid Leader Using AI to Prepare for World of Warcraft: Midnight Race to World First GameRant",
+      "source": "https://gamerant.com",
+      "author": "https://gamerant.com",
+      "published": "2026-12-23T22:29:35+00:00",
+      "image": "",
+      "images": [],
+      "video_url": "",
+      "category": "event",
+      "game_modes": [
+        "esports",
+        "retail"
+      ],
+      "event_date": null,
+      "credibility": "reported",
+      "is_rumor": false,
+      "reddit_score": 0,
+      "reddit_comments": 0,
+      "sources": [
+        "https://gamerant.com"
+      ],
+      "source_count": 1,
+      "source_links": [
+        {
+          "source": "https://gamerant.com",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1VdS1TMTdHb0dzTS03UHJZUjNnRnZSM2xnbXVyY2FhQWw4Q2VOd2hnV2lfUlF6cWxVVjVZZ1RSaUlsZDlIeFh3SUt6RGEwZDNobEF4OGY0OTc4UEtpQkJ1VXhhZHZPdzBIRk81bHR1SHo1aTh1bmcwVQ?oc=5"
+        }
+      ],
+      "id": "99084e240cf9",
+      "cluster_id": "99084e240cf9",
+      "heat_score": 67,
+      "heat_label": "rising"
+    },
+    {
+      "title": "Path of Exile 2's 1.0.1 Patch Notes buff Traps, Swords, Daggers - Maxroll",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNFlxd2VUTXJ3U2FjZGZVNklfUnR3QnM5b1FkTWpaalRDMmJWU0VQUkpwNlhoZzhHeFpYZGdzRHBtNUxCVzNQOWhKaHdDWlExNjNmUm9nMFZqRGg0aUxsVlFUQUxUV1VSTWZTSGF3cEpEOWNaSmI4MmhkZ3VCSnROUHFGYVQ0b1JHcS1mMWx2NnZ4VjQ?oc=5",
+      "summary": "Path of Exile 2's 1.0.1 Patch Notes buff Traps, Swords, Daggers Maxroll",
+      "source": "https://maxroll.gg",
+      "author": "https://maxroll.gg",
+      "published": "2026-12-23T21:32:45+00:00",
+      "image": "",
+      "images": [],
+      "video_url": "",
+      "category": "update",
+      "game_modes": [
+        "retail"
+      ],
+      "event_date": null,
+      "credibility": "reported",
+      "is_rumor": false,
+      "reddit_score": 0,
+      "reddit_comments": 0,
+      "sources": [
+        "https://maxroll.gg"
+      ],
+      "source_count": 1,
+      "source_links": [
+        {
+          "source": "https://maxroll.gg",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNFlxd2VUTXJ3U2FjZGZVNklfUnR3QnM5b1FkTWpaalRDMmJWU0VQUkpwNlhoZzhHeFpYZGdzRHBtNUxCVzNQOWhKaHdDWlExNjNmUm9nMFZqRGg0aUxsVlFUQUxUV1VSTWZTSGF3cEpEOWNaSmI4MmhkZ3VCSnROUHFGYVQ0b1JHcS1mMWx2NnZ4VjQ?oc=5"
+        }
+      ],
+      "id": "fb689eb8f95e",
+      "cluster_id": "fb689eb8f95e",
+      "heat_score": 63,
+      "heat_label": "rising"
+    },
+    {
+      "title": "Path of Exile 2 Patch 1.0.1 Fixes Persistent Ape Bug - Limapagi",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yYzFGZkdZMVdiMU9tZjBnR1prNkJSNXk1ZHp1TzFpcDZCaFY4SUJPSTgyVW9tZkNsOTRidzZNczU5M2R0MW9Uc1RtcjhuNVdTTVJySkVHSWpZcERDSlhPTQ?oc=5",
+      "summary": "Path of Exile 2 Patch 1.0.1 Fixes Persistent Ape Bug Limapagi",
+      "source": "https://www.limapagi.id",
+      "author": "https://www.limapagi.id",
+      "published": "2026-12-23T21:12:00+00:00",
+      "image": "",
+      "images": [],
+      "video_url": "",
+      "category": "update",
+      "game_modes": [
+        "retail"
+      ],
+      "event_date": null,
+      "credibility": "reported",
+      "is_rumor": false,
+      "reddit_score": 0,
+      "reddit_comments": 0,
+      "sources": [
+        "https://www.limapagi.id"
+      ],
+      "source_count": 1,
+      "source_links": [
+        {
+          "source": "https://www.limapagi.id",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yYzFGZkdZMVdiMU9tZjBnR1prNkJSNXk1ZHp1TzFpcDZCaFY4SUJPSTgyVW9tZkNsOTRidzZNczU5M2R0MW9Uc1RtcjhuNVdTTVJySkVHSWpZcERDSlhPTQ?oc=5"
+        }
+      ],
+      "id": "1cd75fbc5774",
+      "cluster_id": "1cd75fbc5774",
+      "heat_score": 61,
+      "heat_label": "rising"
+    },
+    {
+      "title": "For the Next WoW Raid, Team Liquid Raid Leader Describes How He's Using AI to Prepare For the Race to World First - IGN",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbExXRUlkYUNMV2NaZG10LWFYbGZzdlZsc2NEa082eEdTMWp6SGlrSkNFbzJwZFFRRUh1VUpIbHh6LXFkUVlWY0UwZ0pqbFZLZzBrbFl2R2lUeGJ0LTVHRW02aUpyV1hwRDVyb3VIRHlfWTNMTk1maXd3ZHZXdUh3c0NRN29rakFWSkJuN2JiRWo1b055YkMwSFdMQ2o2SnJuVGtWSl9ERVJBQWZv?oc=5",
+      "summary": "For the Next WoW Raid, Team Liquid Raid Leader Describes How He's Using AI to Prepare For the Race to World First IGN",
+      "source": "https://www.ign.com",
+      "author": "https://www.ign.com",
+      "published": "2026-12-23T20:56:25+00:00",
+      "image": "",
+      "images": [],
+      "video_url": "",
+      "category": "event",
+      "game_modes": [
+        "esports",
+        "retail"
+      ],
+      "event_date": null,
+      "credibility": "reported",
+      "is_rumor": false,
+      "reddit_score": 0,
+      "reddit_comments": 0,
+      "sources": [
+        "https://www.ign.com"
+      ],
+      "source_count": 1,
+      "source_links": [
+        {
+          "source": "https://www.ign.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbExXRUlkYUNMV2NaZG10LWFYbGZzdlZsc2NEa082eEdTMWp6SGlrSkNFbzJwZFFRRUh1VUpIbHh6LXFkUVlWY0UwZ0pqbFZLZzBrbFl2R2lUeGJ0LTVHRW02aUpyV1hwRDVyb3VIRHlfWTNMTk1maXd3ZHZXdUh3c0NRN29rakFWSkJuN2JiRWo1b055YkMwSFdMQ2o2SnJuVGtWSl9ERVJBQWZv?oc=5"
+        }
+      ],
+      "id": "4d7b9d84cdfb",
+      "cluster_id": "4d7b9d84cdfb",
+      "heat_score": 65,
+      "heat_label": "rising"
+    },
+    {
+      "title": "WoW Forever Patch 1.60.2 Gives Boats New Models and NPCs - Happy Gamer",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTHYtTzRvM1NITnNnaDZrMEw4RWpGWG5nYzJVUzhfTlNrTFR4OVNobVMwaFJ4RW8zM3JfMktDWFRJT0FkQVlTZlFOc3lWdl84Wlo3VU4zOVc2QWVZZnVLNGtZeDlOUGo3cmd3OG5nN2haMVBVdE4xUEhNSndfa01kbFpsaw?oc=5",
+      "summary": "WoW Forever Patch 1.60.2 Gives Boats New Models and NPCs Happy Gamer",
+      "source": "https://happygamer.com",
+      "author": "https://happygamer.com",
+      "published": "2026-12-23T20:22:51+00:00",
+      "image": "",
+      "images": [],
+      "video_url": "",
+      "category": "update",
+      "game_modes": [
+        "retail"
+      ],
+      "event_date": null,
+      "credibility": "reported",
+      "is_rumor": false,
+      "reddit_score": 0,
+      "reddit_comments": 0,
+      "sources": [
+        "https://happygamer.com"
+      ],
+      "source_count": 1,
+      "source_links": [
+        {
+          "source": "https://happygamer.com",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTHYtTzRvM1NITnNnaDZrMEw4RWpGWG5nYzJVUzhfTlNrTFR4OVNobVMwaFJ4RW8zM3JfMktDWFRJT0FkQVlTZlFOc3lWdl84Wlo3VU4zOVc2QWVZZnVLNGtZeDlOUGo3cmd3OG5nN2haMVBVdE4xUEhNSndfa01kbFpsaw?oc=5"
+        }
+      ],
+      "id": "b745e86db35d",
+      "cluster_id": "b745e86db35d",
+      "heat_score": 61,
+      "heat_label": "rising"
+    },
+    {
+      "title": "World Of Warcraft Just Had An Amazing Year And A Terrible One - Kotaku",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81Xzd5Qjd0ejcwcTNRTmtmblBkaVdKc0JEMnJxbnVobDFfUzNibWpJZkNhdmJDMUxKLU5YbjNucGtna3dOSUtPN2ZnTDktY0Q4eFVSdExHQmdid1l4N2JrTXo0QWs1TUh5cDFzU2x6TEFoYjJMaVdB?oc=5",
+      "summary": "World Of Warcraft Just Had An Amazing Year And A Terrible One Kotaku",
+      "source": "https://kotaku.com",
+      "author": "https://kotaku.com",
+      "published": "2026-12-23T20:00:09+00:00",
+      "image": "",
+      "images": [],
+      "video_url": "",
+      "category": "community",
+      "game_modes": [
+        "retail"
+      ],
+      "event_date": null,
+      "credibility": "reported",
+      "is_rumor": false,
+      "reddit_score": 0,
+      "reddit_comments": 0,
+      "sources": [
+        "https://kotaku.com"
+      ],
+      "source_count": 1,
+      "source_links": [
+        {
+          "source": "https://kotaku.com",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81Xzd5Qjd0ejcwcTNRTmtmblBkaVdKc0JEMnJxbnVobDFfUzNibWpJZkNhdmJDMUxKLU5YbjNucGtna3dOSUtPN2ZnTDktY0Q4eFVSdExHQmdid1l4N2JrTXo0QWs1TUh5cDFzU2x6TEFoYjJMaVdB?oc=5"
+        }
+      ],
+      "id": "7035ca199248",
+      "cluster_id": "7035ca199248",
+      "heat_score": 58,
+      "heat_label": "rising"
+    },
+    {
+      "title": "World of Warcraft: Midnight - IGN",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80ZzBvcnVzWkRCcTBiOE01NmFudVNzbENTUDRRUElFRG1ZaWRIX1c3eVRCcTdwTTR6d0JJc2VHbUZ0M2JhUlNZNWZMNXM3cUJvRnNya25USDNVLThSbm9XNHFR?oc=5",
+      "summary": "World of Warcraft: Midnight IGN",
+      "source": "https://www.ign.com",
+      "author": "https://www.ign.com",
+      "published": "2026-12-23T19:51:04+00:00",
+      "image": "",
+      "images": [],
+      "video_url": "",
+      "category": "community",
+      "game_modes": [
+        "retail"
+      ],
+      "event_date": null,
+      "credibility": "reported",
+      "is_rumor": false,
+      "reddit_score": 0,
+      "reddit_comments": 0,
+      "sources": [
+        "https://www.ign.com"
+      ],
+      "source_count": 1,
+      "source_links": [
+        {
+          "source": "https://www.ign.com",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80ZzBvcnVzWkRCcTBiOE01NmFudVNzbENTUDRRUElFRG1ZaWRIX1c3eVRCcTdwTTR6d0JJc2VHbUZ0M2JhUlNZNWZMNXM3cUJvRnNya25USDNVLThSbm9XNHFR?oc=5"
+        }
+      ],
+      "id": "7b6d0bcaf6b6",
+      "cluster_id": "7b6d0bcaf6b6",
+      "heat_score": 60,
+      "heat_label": "rising"
+    },
+    {
+      "title": "Where to get Skin of Shadow in WoW Forever - Destructoid",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9nWTJWdVNTMmtuTlRjUDI2ZERsS3ViUmRWQmhibjdoSldnWXQzX0Q0UDYwbEZjLXl0NHhrbmJKTktDOWM1NjdpTzJ3RGZCYWtuQ010eXdscG5KTV9QMFJMWjFYN2F6OERSaWdmaTRVR3JWWE1mSksweEhvcw?oc=5",
+      "summary": "Where to get Skin of Shadow in WoW Forever Destructoid",
+      "source": "https://www.destructoid.com",
+      "author": "https://www.destructoid.com",
+      "published": "2026-12-23T19:51:00+00:00",
+      "image": "",
+      "images": [],
+      "video_url": "",
+      "category": "community",
+      "game_modes": [
+        "retail"
+      ],
+      "event_date": null,
+      "credibility": "reported",
+      "is_rumor": false,
+      "reddit_score": 0,
+      "reddit_comments": 0,
+      "sources": [
+        "https://www.destructoid.com"
+      ],
+      "source_count": 1,
+      "source_links": [
+        {
+          "source": "https://www.destructoid.com",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9nWTJWdVNTMmtuTlRjUDI2ZERsS3ViUmRWQmhibjdoSldnWXQzX0Q0UDYwbEZjLXl0NHhrbmJKTktDOWM1NjdpTzJ3RGZCYWtuQ010eXdscG5KTV9QMFJMWjFYN2F6OERSaWdmaTRVR3JWWE1mSksweEhvcw?oc=5"
+        }
+      ],
+      "id": "6ad034445b4a",
+      "cluster_id": "6ad034445b4a",
+      "heat_score": 58,
+      "heat_label": "rising"
+    },
+    {
+      "title": "All New Toys in Patch 12.2 - New Azerite Elemental Transform Toy",
+      "url": "https://www.wowhead.com/news=384315/all-new-toys-in-patch-12-2-new-azerite-elemental-transform-toy",
+      "summary": "Many toys with unique effects are being added in Patch 12.2, including a toy that allows players to turn into an Azerite Elemental! Continue reading »",
+      "source": "Wowhead",
+      "author": "Wowhead",
+      "published": "2026-12-23T19:17:47+00:00",
+      "image": "https://wow.zamimg.com/uploads/blog/images/56564-all-new-toys-in-patch-12-2-new-azerite-elemental-transform-toy.jpg",
+      "images": [
+        "https://wow.zamimg.com/uploads/blog/images/56564-all-new-toys-in-patch-12-2-new-azerite-elemental-transform-toy.jpg"
+      ],
+      "video_url": "",
+      "category": "update",
+      "game_modes": [
+        "retail"
+      ],
+      "event_date": null,
+      "credibility": "reported",
+      "is_rumor": false,
+      "reddit_score": 0,
+      "reddit_comments": 0,
+      "sources": [
+        "Wowhead"
+      ],
+      "source_count": 1,
+      "source_links": [
+        {
+          "source": "Wowhead",
+          "url": "https://www.wowhead.com/news=384315/all-new-toys-in-patch-12-2-new-azerite-elemental-transform-toy"
+        }
+      ],
+      "id": "54d20bca47d1",
+      "cluster_id": "54d20bca47d1",
+      "heat_score": 60,
+      "heat_label": "rising"
+    },
     {
       "title": "Casually Classic: Will WoW Forever’s hardcore mode be more than a novelty? - Massively Overpowered",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORDFNWlBYckcxUnVPam5OZEVrLVZJN2VGUDBkTW11SnVVQ3NSWlVOX05Rc3VHclM5Q1czLTZFQkpaYXZWZ0w4VTVlZDdYN1hrRG0ybkEyMjlsUC1hY2RwQ2dmdEF4SVdpdFlyeXhhMG1wVlRiQzU1c0gxWmg4THgzSzRhbXozYjNvMkNaNmRvck5MM1ZDQm9HbUJNMm5tMDFVblpIeU10dnhJT2c?oc=5",
@@ -39,7 +417,41 @@
       ],
       "id": "25705b208707",
       "cluster_id": "25705b208707",
-      "heat_score": 62,
+      "heat_score": 60,
+      "heat_label": "rising"
+    },
+    {
+      "title": "New Resident Evil Requiem Update is a Game-Changer - GameRant",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54NmhKMlVEelZ2aVNmN1RNWHZ6alRlRVRrY0V6OTAzZlkta0hRMTVRSlZTZWJKX3FpcVZ4bW1ReGZLTW5NWXQ4c2l0SnRlOVdyZTdyWDVaXzVLSy1LaXpaa05URkJxOHRjU25WR1ZtWHVkNEVTUjRJ?oc=5",
+      "summary": "New Resident Evil Requiem Update is a Game-Changer GameRant",
+      "source": "https://gamerant.com",
+      "author": "https://gamerant.com",
+      "published": "2026-12-23T17:57:52+00:00",
+      "image": "",
+      "images": [],
+      "video_url": "",
+      "category": "update",
+      "game_modes": [
+        "retail"
+      ],
+      "event_date": null,
+      "credibility": "reported",
+      "is_rumor": false,
+      "reddit_score": 0,
+      "reddit_comments": 0,
+      "sources": [
+        "https://gamerant.com"
+      ],
+      "source_count": 1,
+      "source_links": [
+        {
+          "source": "https://gamerant.com",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54NmhKMlVEelZ2aVNmN1RNWHZ6alRlRVRrY0V6OTAzZlkta0hRMTVRSlZTZWJKX3FpcVZ4bW1ReGZLTW5NWXQ4c2l0SnRlOVdyZTdyWDVaXzVLSy1LaXpaa05URkJxOHRjU25WR1ZtWHVkNEVTUjRJ?oc=5"
+        }
+      ],
+      "id": "a9e0262c92dc",
+      "cluster_id": "a9e0262c92dc",
+      "heat_score": 58,
       "heat_label": "rising"
     },
     {
@@ -73,7 +485,7 @@
       ],
       "id": "12ba560710b7",
       "cluster_id": "12ba560710b7",
-      "heat_score": 60,
+      "heat_score": 58,
       "heat_label": "rising"
     },
     {
@@ -107,7 +519,41 @@
       ],
       "id": "9f29f9e47353",
       "cluster_id": "9f29f9e47353",
-      "heat_score": 59,
+      "heat_score": 57,
+      "heat_label": "rising"
+    },
+    {
+      "title": "The 5 Best Multiplayer Games of 2026 - The Nerd Stash",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tS2x2c0FkTUx0RTZCa3JmbWFoTnpvcXdmMWZLNExjS21tZ2hwc2gxRHNPNXVYRm1RRUdUTEgtRmtZdXY0YmtLdm9PT01ET19NVWVELURtZXNCSVZqckZzMGUwaTRPQmdYT1hqbWtIaw?oc=5",
+      "summary": "The 5 Best Multiplayer Games of 2026 The Nerd Stash",
+      "source": "https://thenerdstash.com",
+      "author": "https://thenerdstash.com",
+      "published": "2026-12-23T16:17:19+00:00",
+      "image": "",
+      "images": [],
+      "video_url": "",
+      "category": "community",
+      "game_modes": [
+        "retail"
+      ],
+      "event_date": null,
+      "credibility": "reported",
+      "is_rumor": false,
+      "reddit_score": 0,
+      "reddit_comments": 0,
+      "sources": [
+        "https://thenerdstash.com"
+      ],
+      "source_count": 1,
+      "source_links": [
+        {
+          "source": "https://thenerdstash.com",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tS2x2c0FkTUx0RTZCa3JmbWFoTnpvcXdmMWZLNExjS21tZ2hwc2gxRHNPNXVYRm1RRUdUTEgtRmtZdXY0YmtLdm9PT01ET19NVWVELURtZXNCSVZqckZzMGUwaTRPQmdYT1hqbWtIaw?oc=5"
+        }
+      ],
+      "id": "3673009a6172",
+      "cluster_id": "3673009a6172",
+      "heat_score": 57,
       "heat_label": "rising"
     },
     {
@@ -116,7 +562,7 @@
       "summary": "Blizzard plans to slow down WoW Forever balance changes KitGuru",
       "source": "https://www.kitguru.net",
       "author": "https://www.kitguru.net",
-      "published": "2026-12-23T16:01:34+00:00",
+      "published": "2026-12-23T16:02:24+00:00",
       "image": "",
       "images": [],
       "video_url": "",
@@ -141,7 +587,7 @@
       ],
       "id": "26731b7c3772",
       "cluster_id": "26731b7c3772",
-      "heat_score": 59,
+      "heat_score": 57,
       "heat_label": "rising"
     },
     {
@@ -177,16 +623,16 @@
       ],
       "id": "da059e3e0af5",
       "cluster_id": "da059e3e0af5",
-      "heat_score": 63,
+      "heat_score": 61,
       "heat_label": "rising"
     },
     {
-      "title": "World of Warcraft: Midnight - IGN",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80ZzBvcnVzWkRCcTBiOE01NmFudVNzbENTUDRRUElFRG1ZaWRIX1c3eVRCcTdwTTR6d0JJc2VHbUZ0M2JhUlNZNWZMNXM3cUJvRnNya25USDNVLThSbm9XNHFR?oc=5",
-      "summary": "World of Warcraft: Midnight IGN",
-      "source": "https://www.ign.com",
-      "author": "https://www.ign.com",
-      "published": "2026-12-23T15:52:35+00:00",
+      "title": "Once Human is Getting a Solo PvE Challenge Mode Event, Unknown Rift - MMORPG.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWE9HUmdpSXhzc09DWVl6ekJ5MmRzZGFHOWZ6cGp3UTQ4emhWNkJmQ1BkNUlJcWRkQjNmZlZHZmZza0V3OGhTN0hPSkNBUUtpbkdpZHNUTjAwOUk1eUFwQjVDcUxMLXBYWGtyeTlmMWxURS05RGZnZkg4bnJ3OS05VDRjU0pWamJVcENtcTBtZFpNR3pfMm9RT3Q3SFZlSUZ6UjdqeWUxWUvSAbQBQVVfeXFMUHlYRnF0NEw5WldaQnlEUEIzX29YNjJzaTFGMGNtbGo0S0RweGY4Y0JSX2lOX0NMWGk3M3Vzck5Ra1RuYmtCN2dhNG9nRElBdzlRWXlvcGdPTVpCY3VHRnJPaXNUX3UwczIwSzZidm94TXRnNnlwbWE4YU1xYnFTcWtjSDZkSjRGenkxNXdOYkxFWWxrNlY0Wkh4Vk83SUxyLWo1VEI3V3FwWTViaERHRFhfOEk5?oc=5",
+      "summary": "Once Human is Getting a Solo PvE Challenge Mode Event, Unknown Rift MMORPG.com",
+      "source": "https://www.mmorpg.com",
+      "author": "https://www.mmorpg.com",
+      "published": "2026-12-23T16:00:00+00:00",
       "image": "",
       "images": [],
       "video_url": "",
@@ -200,18 +646,52 @@
       "reddit_score": 0,
       "reddit_comments": 0,
       "sources": [
-        "https://www.ign.com"
+        "https://www.mmorpg.com"
       ],
       "source_count": 1,
       "source_links": [
         {
-          "source": "https://www.ign.com",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80ZzBvcnVzWkRCcTBiOE01NmFudVNzbENTUDRRUElFRG1ZaWRIX1c3eVRCcTdwTTR6d0JJc2VHbUZ0M2JhUlNZNWZMNXM3cUJvRnNya25USDNVLThSbm9XNHFR?oc=5"
+          "source": "https://www.mmorpg.com",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWE9HUmdpSXhzc09DWVl6ekJ5MmRzZGFHOWZ6cGp3UTQ4emhWNkJmQ1BkNUlJcWRkQjNmZlZHZmZza0V3OGhTN0hPSkNBUUtpbkdpZHNUTjAwOUk1eUFwQjVDcUxMLXBYWGtyeTlmMWxURS05RGZnZkg4bnJ3OS05VDRjU0pWamJVcENtcTBtZFpNR3pfMm9RT3Q3SFZlSUZ6UjdqeWUxWUvSAbQBQVVfeXFMUHlYRnF0NEw5WldaQnlEUEIzX29YNjJzaTFGMGNtbGo0S0RweGY4Y0JSX2lOX0NMWGk3M3Vzck5Ra1RuYmtCN2dhNG9nRElBdzlRWXlvcGdPTVpCY3VHRnJPaXNUX3UwczIwSzZidm94TXRnNnlwbWE4YU1xYnFTcWtjSDZkSjRGenkxNXdOYkxFWWxrNlY0Wkh4Vk83SUxyLWo1VEI3V3FwWTViaERHRFhfOEk5?oc=5"
         }
       ],
-      "id": "7b6d0bcaf6b6",
-      "cluster_id": "7b6d0bcaf6b6",
-      "heat_score": 61,
+      "id": "48bdb11cfb6a",
+      "cluster_id": "48bdb11cfb6a",
+      "heat_score": 57,
+      "heat_label": "rising"
+    },
+    {
+      "title": "MMORPG 2026 GOTY Awards - Best Indie MMO - MMORPG.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxON3I4dnJBQS1Cbkc5SWVCX2o3UmdCampsVXFVX0hZSjE0YXJZcURfUmp3S0RFZUh0UnpaRkhBZU1yeEJxWXZxNFZ3Qm53OEhpaUtfU1RsQ25kM2dacGx3NS1NSXJacTN5WFZyaHRuNVg3QXJQQ3hpdFhaV0VfZFFwSFBzT0NUQdIBkgFBVV95cUxOdVVkX3oyQ0JLUVdFSmVvV0ZGUWtNMHpZQnE4b2psd0ZTQWRVWFZSMmVfZnc5VnZBY2V0TEZuUlU1WkN5VTRvTzh2bUZhT2Nmb2QzUDVnV0NIQ19Ldmc2cHd0MmZqaHVCMXlhUV9TTlFuS2p2Tnk1RU9zQ2hYUHI1MVFpZFFmNUI3RjdnZ2RuMUVmZw?oc=5",
+      "summary": "MMORPG 2026 GOTY Awards - Best Indie MMO MMORPG.com",
+      "source": "https://www.mmorpg.com",
+      "author": "https://www.mmorpg.com",
+      "published": "2026-12-23T16:00:00+00:00",
+      "image": "",
+      "images": [],
+      "video_url": "",
+      "category": "community",
+      "game_modes": [
+        "retail"
+      ],
+      "event_date": null,
+      "credibility": "reported",
+      "is_rumor": false,
+      "reddit_score": 0,
+      "reddit_comments": 0,
+      "sources": [
+        "https://www.mmorpg.com"
+      ],
+      "source_count": 1,
+      "source_links": [
+        {
+          "source": "https://www.mmorpg.com",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxON3I4dnJBQS1Cbkc5SWVCX2o3UmdCampsVXFVX0hZSjE0YXJZcURfUmp3S0RFZUh0UnpaRkhBZU1yeEJxWXZxNFZ3Qm53OEhpaUtfU1RsQ25kM2dacGx3NS1NSXJacTN5WFZyaHRuNVg3QXJQQ3hpdFhaV0VfZFFwSFBzT0NUQdIBkgFBVV95cUxOdVVkX3oyQ0JLUVdFSmVvV0ZGUWtNMHpZQnE4b2psd0ZTQWRVWFZSMmVfZnc5VnZBY2V0TEZuUlU1WkN5VTRvTzh2bUZhT2Nmb2QzUDVnV0NIQ19Ldmc2cHd0MmZqaHVCMXlhUV9TTlFuS2p2Tnk1RU9zQ2hYUHI1MVFpZFFmNUI3RjdnZ2RuMUVmZw?oc=5"
+        }
+      ],
+      "id": "90f2f67e8df3",
+      "cluster_id": "90f2f67e8df3",
+      "heat_score": 57,
       "heat_label": "rising"
     },
     {
@@ -247,7 +727,7 @@
       ],
       "id": "30d0e8908ded",
       "cluster_id": "30d0e8908ded",
-      "heat_score": 59,
+      "heat_score": 57,
       "heat_label": "rising"
     },
     {
@@ -281,7 +761,7 @@
       ],
       "id": "802e8caded13",
       "cluster_id": "802e8caded13",
-      "heat_score": 59,
+      "heat_score": 57,
       "heat_label": "rising"
     },
     {
@@ -317,7 +797,7 @@
       ],
       "id": "edb6e337dcaf",
       "cluster_id": "edb6e337dcaf",
-      "heat_score": 62,
+      "heat_score": 60,
       "heat_label": "rising"
     },
     {
@@ -351,7 +831,7 @@
       ],
       "id": "b7895c6d1114",
       "cluster_id": "b7895c6d1114",
-      "heat_score": 59,
+      "heat_score": 57,
       "heat_label": "rising"
     },
     {
@@ -385,7 +865,7 @@
       ],
       "id": "21b269dd721f",
       "cluster_id": "21b269dd721f",
-      "heat_score": 59,
+      "heat_score": 57,
       "heat_label": "rising"
     },
     {
@@ -419,7 +899,7 @@
       ],
       "id": "df85e04bf92a",
       "cluster_id": "df85e04bf92a",
-      "heat_score": 55,
+      "heat_score": 53,
       "heat_label": "rising"
     },
     {
@@ -455,7 +935,41 @@
       ],
       "id": "44a0a67dbf03",
       "cluster_id": "44a0a67dbf03",
-      "heat_score": 60,
+      "heat_score": 58,
+      "heat_label": "rising"
+    },
+    {
+      "title": "Xbox and Skydance announce first Halo feature film and Warcraft TV series - Inven Global",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPckZlSlFkenJnbVNFbEZWdnlyazI2T3Uxd1Nzc0NsVW4zYklScnRVWDdDWms4RlR1ODRtemJUc3FlVzNSMjUyaGxORTNnNDVjNzhFWVNsSkpkNm10ODZuVldwek1ZUjdXWWYzdXA3c3ZFWDV5Q3RhODdYN3FtYV9HMVhJTzRHZTFQa1EwUUhqYXJrODkyc3NBV0ZTT21zbXA5M3l5cTRTQXI2R0I5ZHViUlA3aTR3MVk?oc=5",
+      "summary": "Xbox and Skydance announce first Halo feature film and Warcraft TV series Inven Global",
+      "source": "https://www.invenglobal.com",
+      "author": "https://www.invenglobal.com",
+      "published": "2026-12-22T23:28:29+00:00",
+      "image": "",
+      "images": [],
+      "video_url": "",
+      "category": "community",
+      "game_modes": [
+        "retail"
+      ],
+      "event_date": null,
+      "credibility": "reported",
+      "is_rumor": false,
+      "reddit_score": 0,
+      "reddit_comments": 0,
+      "sources": [
+        "https://www.invenglobal.com"
+      ],
+      "source_count": 1,
+      "source_links": [
+        {
+          "source": "https://www.invenglobal.com",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPckZlSlFkenJnbVNFbEZWdnlyazI2T3Uxd1Nzc0NsVW4zYklScnRVWDdDWms4RlR1ODRtemJUc3FlVzNSMjUyaGxORTNnNDVjNzhFWVNsSkpkNm10ODZuVldwek1ZUjdXWWYzdXA3c3ZFWDV5Q3RhODdYN3FtYV9HMVhJTzRHZTFQa1EwUUhqYXJrODkyc3NBV0ZTT21zbXA5M3l5cTRTQXI2R0I5ZHViUlA3aTR3MVk?oc=5"
+        }
+      ],
+      "id": "6bc0c4914697",
+      "cluster_id": "6bc0c4914697",
+      "heat_score": 51,
       "heat_label": "rising"
     },
     {
@@ -489,7 +1003,7 @@
       ],
       "id": "34813f006103",
       "cluster_id": "34813f006103",
-      "heat_score": 53,
+      "heat_score": 51,
       "heat_label": "rising"
     },
     {
@@ -523,7 +1037,7 @@
       ],
       "id": "3c580f7b439d",
       "cluster_id": "3c580f7b439d",
-      "heat_score": 53,
+      "heat_score": 51,
       "heat_label": "rising"
     },
     {
@@ -557,7 +1071,7 @@
       ],
       "id": "641366c69136",
       "cluster_id": "641366c69136",
-      "heat_score": 53,
+      "heat_score": 51,
       "heat_label": "rising"
     },
     {
@@ -593,7 +1107,7 @@
       ],
       "id": "d8f0bd237d85",
       "cluster_id": "d8f0bd237d85",
-      "heat_score": 54,
+      "heat_score": 52,
       "heat_label": "rising"
     },
     {
@@ -629,7 +1143,7 @@
       ],
       "id": "6eebd43ac52b",
       "cluster_id": "6eebd43ac52b",
-      "heat_score": 54,
+      "heat_score": 52,
       "heat_label": "rising"
     },
     {
@@ -672,7 +1186,7 @@
       ],
       "id": "5353dfb01e7d",
       "cluster_id": "5353dfb01e7d",
-      "heat_score": 60,
+      "heat_score": 58,
       "heat_label": "rising"
     },
     {
@@ -706,7 +1220,7 @@
       ],
       "id": "10a64ed63751",
       "cluster_id": "10a64ed63751",
-      "heat_score": 52,
+      "heat_score": 50,
       "heat_label": "rising"
     },
     {
@@ -742,7 +1256,7 @@
       ],
       "id": "fddc6c0e29cc",
       "cluster_id": "fddc6c0e29cc",
-      "heat_score": 56,
+      "heat_score": 54,
       "heat_label": "rising"
     },
     {
@@ -776,7 +1290,7 @@
       ],
       "id": "92de86418010",
       "cluster_id": "92de86418010",
-      "heat_score": 56,
+      "heat_score": 54,
       "heat_label": "rising"
     },
     {
@@ -811,7 +1325,7 @@
       ],
       "id": "f77709188caf",
       "cluster_id": "f77709188caf",
-      "heat_score": 56,
+      "heat_score": 54,
       "heat_label": "rising"
     },
     {
@@ -847,7 +1361,7 @@
       ],
       "id": "42d9b8bb00e8",
       "cluster_id": "42d9b8bb00e8",
-      "heat_score": 54,
+      "heat_score": 52,
       "heat_label": "rising"
     },
     {
@@ -883,7 +1397,7 @@
       ],
       "id": "94f196f058a2",
       "cluster_id": "94f196f058a2",
-      "heat_score": 54,
+      "heat_score": 52,
       "heat_label": "rising"
     },
     {
@@ -919,7 +1433,7 @@
       ],
       "id": "bc86c1af1dc7",
       "cluster_id": "bc86c1af1dc7",
-      "heat_score": 53,
+      "heat_score": 52,
       "heat_label": "rising"
     },
     {
@@ -953,8 +1467,8 @@
       ],
       "id": "3f43d40d4d44",
       "cluster_id": "3f43d40d4d44",
-      "heat_score": 51,
-      "heat_label": "rising"
+      "heat_score": 49,
+      "heat_label": "steady"
     },
     {
       "title": "Complete Stratholme and Scholomance for This Week's Gold Quest in WoW: Forever",
@@ -990,8 +1504,8 @@
       ],
       "id": "d579cb0a6b3e",
       "cluster_id": "d579cb0a6b3e",
-      "heat_score": 51,
-      "heat_label": "rising"
+      "heat_score": 49,
+      "heat_label": "steady"
     },
     {
       "title": "World of Warcraft: Forever is Buffing Mages But Leaves The Worst Spec in C-Tier - OpenCritic",
@@ -1029,7 +1543,7 @@
       ],
       "id": "b9fe454d7f45",
       "cluster_id": "b9fe454d7f45",
-      "heat_score": 57,
+      "heat_score": 56,
       "heat_label": "rising"
     },
     {
@@ -1065,7 +1579,7 @@
       ],
       "id": "4ae57f1cd017",
       "cluster_id": "4ae57f1cd017",
-      "heat_score": 55,
+      "heat_score": 53,
       "heat_label": "rising"
     },
     {
@@ -1101,7 +1615,7 @@
       ],
       "id": "7b04c600f6e7",
       "cluster_id": "7b04c600f6e7",
-      "heat_score": 54,
+      "heat_score": 52,
       "heat_label": "rising"
     },
     {
@@ -1135,8 +1649,8 @@
       ],
       "id": "2f304ef48461",
       "cluster_id": "2f304ef48461",
-      "heat_score": 50,
-      "heat_label": "rising"
+      "heat_score": 48,
+      "heat_label": "steady"
     },
     {
       "title": "A Very Strong Throwback: Restoration Shaman Tier Set Review for Patch 12.2",
@@ -1171,7 +1685,7 @@
       ],
       "id": "9aef00884ac2",
       "cluster_id": "9aef00884ac2",
-      "heat_score": 54,
+      "heat_score": 52,
       "heat_label": "rising"
     },
     {
@@ -1205,7 +1719,7 @@
       ],
       "id": "ffa19e25717a",
       "cluster_id": "ffa19e25717a",
-      "heat_score": 52,
+      "heat_score": 50,
       "heat_label": "rising"
     },
     {
@@ -1239,8 +1753,8 @@
       ],
       "id": "6556db4da9b8",
       "cluster_id": "6556db4da9b8",
-      "heat_score": 50,
-      "heat_label": "rising"
+      "heat_score": 48,
+      "heat_label": "steady"
     },
     {
       "title": "World of Warcraft: Forever review - an excellent MMO that enhances a classic, but not to its full potential - Eurogamer.net",
@@ -1273,8 +1787,8 @@
       ],
       "id": "f26048e18746",
       "cluster_id": "f26048e18746",
-      "heat_score": 51,
-      "heat_label": "rising"
+      "heat_score": 49,
+      "heat_label": "steady"
     },
     {
       "title": "World of Warcraft: Forever's rapid-fire balance changes 'will not be the norm' going forward, say devs - PC Gamer",
@@ -1312,7 +1826,7 @@
       ],
       "id": "b49f29b52e23",
       "cluster_id": "b49f29b52e23",
-      "heat_score": 54,
+      "heat_score": 52,
       "heat_label": "rising"
     },
     {
@@ -1346,7 +1860,7 @@
       ],
       "id": "4e926b090e27",
       "cluster_id": "4e926b090e27",
-      "heat_score": 49,
+      "heat_score": 47,
       "heat_label": "steady"
     },
     {
@@ -1380,7 +1894,7 @@
       ],
       "id": "809f006821f2",
       "cluster_id": "809f006821f2",
-      "heat_score": 49,
+      "heat_score": 47,
       "heat_label": "steady"
     },
     {
@@ -1414,7 +1928,7 @@
       ],
       "id": "0ef390cae241",
       "cluster_id": "0ef390cae241",
-      "heat_score": 48,
+      "heat_score": 47,
       "heat_label": "steady"
     },
     {
@@ -1448,7 +1962,7 @@
       ],
       "id": "02c59a8d0a27",
       "cluster_id": "02c59a8d0a27",
-      "heat_score": 48,
+      "heat_score": 46,
       "heat_label": "steady"
     },
     {
@@ -1483,8 +1997,8 @@
       ],
       "id": "5360da009ce4",
       "cluster_id": "5360da009ce4",
-      "heat_score": 50,
-      "heat_label": "rising"
+      "heat_score": 48,
+      "heat_label": "steady"
     },
     {
       "title": "Hotfixes: December 21, 2026 — World of Warcraft - Blizzard News",
@@ -1513,15 +2027,11 @@
         {
           "source": "https://news.blizzard.com",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmU282dXRHT01rOVdSeEdveERWWG1MYTNEN1BMdW5pTHR0dG53eUs1MGMyam5zclFZRUp0XzJqM0tFSXhYNWRNSWh3US10SWFsOTdxdmNJTGRTWEVHS0phUWE1TWpYNzRsdXRDTXliM2JpUXVEeC1tcFFzQ0JuaUU?oc=5"
-        },
-        {
-          "source": "https://news.blizzard.com",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOFc5NmwtSFlETnFaZWE5Mm9KZHpiV1BzRHRUVUlzN1E4eUxIRE9qNlYwanlKZ1NISWhBbmlzR2hLWlhydzF2MFFjbVNwN2tFTk1sRXdQOFN4eTRCNjR6UF9wOU9US3BWYUJxYnBPNTR5U1dObVIzNVNXeUtRNHdMTnh5RU9GQkdVeXh6LTZmNA?oc=5"
         }
       ],
       "id": "309f1c5b1e2e",
       "cluster_id": "309f1c5b1e2e",
-      "heat_score": 47,
+      "heat_score": 46,
       "heat_label": "steady"
     },
     {
@@ -1555,7 +2065,7 @@
       ],
       "id": "a183987ba269",
       "cluster_id": "a183987ba269",
-      "heat_score": 49,
+      "heat_score": 47,
       "heat_label": "steady"
     },
     {
@@ -1589,7 +2099,7 @@
       ],
       "id": "e0b2cb329875",
       "cluster_id": "e0b2cb329875",
-      "heat_score": 48,
+      "heat_score": 46,
       "heat_label": "steady"
     },
     {
@@ -1625,7 +2135,7 @@
       ],
       "id": "e2e69f5b38d5",
       "cluster_id": "e2e69f5b38d5",
-      "heat_score": 48,
+      "heat_score": 46,
       "heat_label": "steady"
     },
     {
@@ -1661,7 +2171,7 @@
       ],
       "id": "a4227353bc16",
       "cluster_id": "a4227353bc16",
-      "heat_score": 47,
+      "heat_score": 46,
       "heat_label": "steady"
     },
     {
@@ -1695,7 +2205,7 @@
       ],
       "id": "b35dbde0181e",
       "cluster_id": "b35dbde0181e",
-      "heat_score": 45,
+      "heat_score": 43,
       "heat_label": "steady"
     },
     {
@@ -1729,7 +2239,7 @@
       ],
       "id": "0ec17393b6d6",
       "cluster_id": "0ec17393b6d6",
-      "heat_score": 47,
+      "heat_score": 45,
       "heat_label": "steady"
     },
     {
@@ -1763,7 +2273,7 @@
       ],
       "id": "cc5dcc1b7897",
       "cluster_id": "cc5dcc1b7897",
-      "heat_score": 45,
+      "heat_score": 43,
       "heat_label": "steady"
     },
     {
@@ -1797,7 +2307,7 @@
       ],
       "id": "3a97bf2e61ea",
       "cluster_id": "3a97bf2e61ea",
-      "heat_score": 49,
+      "heat_score": 47,
       "heat_label": "steady"
     },
     {
@@ -1831,7 +2341,7 @@
       ],
       "id": "bb1addfc5de7",
       "cluster_id": "bb1addfc5de7",
-      "heat_score": 45,
+      "heat_score": 43,
       "heat_label": "steady"
     },
     {
@@ -1866,7 +2376,7 @@
       ],
       "id": "e286b6c6532d",
       "cluster_id": "e286b6c6532d",
-      "heat_score": 47,
+      "heat_score": 45,
       "heat_label": "steady"
     },
     {
@@ -1902,7 +2412,7 @@
       ],
       "id": "29684079aaa1",
       "cluster_id": "29684079aaa1",
-      "heat_score": 48,
+      "heat_score": 47,
       "heat_label": "steady"
     },
     {
@@ -1936,7 +2446,7 @@
       ],
       "id": "216efe7724f3",
       "cluster_id": "216efe7724f3",
-      "heat_score": 44,
+      "heat_score": 42,
       "heat_label": "steady"
     },
     {
@@ -1970,7 +2480,7 @@
       ],
       "id": "4cb00aa7b725",
       "cluster_id": "4cb00aa7b725",
-      "heat_score": 46,
+      "heat_score": 44,
       "heat_label": "steady"
     },
     {
@@ -2006,7 +2516,7 @@
       ],
       "id": "cf2b90f894fc",
       "cluster_id": "cf2b90f894fc",
-      "heat_score": 46,
+      "heat_score": 44,
       "heat_label": "steady"
     },
     {
@@ -2040,7 +2550,7 @@
       ],
       "id": "d192a4f5f37b",
       "cluster_id": "d192a4f5f37b",
-      "heat_score": 44,
+      "heat_score": 42,
       "heat_label": "steady"
     },
     {
@@ -2083,41 +2593,7 @@
       ],
       "id": "e4cf75b139f7",
       "cluster_id": "e4cf75b139f7",
-      "heat_score": 44,
-      "heat_label": "steady"
-    },
-    {
-      "title": "Lost Ark's 'Crit the Halls' Update Adds Kazeros Denouement Extreme, Reworks Critical Hits, With New Mechanic - MMORPG.com",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUndZY2FuWmppamlNaDZaSWdEMjN3VHAwQ3NQTGpfTzdnX21uWjhJdTB1SHc1ZzQ4R09oYjU4SjRZajlqN1VpekNtM1NZYW5feFRmRXhqYkNwMGRCbnBONHA0WnZuSmJNYmttQm5Jb2xxQmpOcmVvSkxXTHRWcmVidTRMODlrUnpfZDE1UzV1cEwxQzJvLUZOTDg1R0dmSDAxaUl1SUNkOWpzS1UzbzVRUm00TUgyNDJuWGZrZWJIanZWemJfa28xNk9VdUNHVFI4eEl5MkZHWTJkd9IB5gFBVV95cUxPNkRHSVpoRmVUTGNXcjlOX1pIaXB0UmgwUU5lNkQxQmtXVDV2M04xbzdCRzRMcWQ1cUJtQ1dMOTRwbEdfZmhhcmpEWTlwbDRrNzdFZWtoYXc0OXl3TUJNSEp2R2R0NHIxS25POEhhMHpNWUNrUWV3c0VDRThmOXoyMDVHN0pOdjQ4S3lzbEVsRS1GZVJxbzlzN0FkdVBESzRmR2UwQTN1UWp6QUR0LWx0V2FlU0FLLTkwaUJZel9icWs2UTlmdnQxajBaY1A4c1Rrb0pUaWNMV2htY0NCV1JZM19DOVlKQQ?oc=5",
-      "summary": "Lost Ark's 'Crit the Halls' Update Adds Kazeros Denouement Extreme, Reworks Critical Hits, With New Mechanic MMORPG.com",
-      "source": "https://www.mmorpg.com",
-      "author": "https://www.mmorpg.com",
-      "published": "2026-12-21T21:35:00+00:00",
-      "image": "",
-      "images": [],
-      "video_url": "",
-      "category": "update",
-      "game_modes": [
-        "retail"
-      ],
-      "event_date": null,
-      "credibility": "reported",
-      "is_rumor": false,
-      "reddit_score": 0,
-      "reddit_comments": 0,
-      "sources": [
-        "https://www.mmorpg.com"
-      ],
-      "source_count": 1,
-      "source_links": [
-        {
-          "source": "https://www.mmorpg.com",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUndZY2FuWmppamlNaDZaSWdEMjN3VHAwQ3NQTGpfTzdnX21uWjhJdTB1SHc1ZzQ4R09oYjU4SjRZajlqN1VpekNtM1NZYW5feFRmRXhqYkNwMGRCbnBONHA0WnZuSmJNYmttQm5Jb2xxQmpOcmVvSkxXTHRWcmVidTRMODlrUnpfZDE1UzV1cEwxQzJvLUZOTDg1R0dmSDAxaUl1SUNkOWpzS1UzbzVRUm00TUgyNDJuWGZrZWJIanZWemJfa28xNk9VdUNHVFI4eEl5MkZHWTJkd9IB5gFBVV95cUxPNkRHSVpoRmVUTGNXcjlOX1pIaXB0UmgwUU5lNkQxQmtXVDV2M04xbzdCRzRMcWQ1cUJtQ1dMOTRwbEdfZmhhcmpEWTlwbDRrNzdFZWtoYXc0OXl3TUJNSEp2R2R0NHIxS25POEhhMHpNWUNrUWV3c0VDRThmOXoyMDVHN0pOdjQ4S3lzbEVsRS1GZVJxbzlzN0FkdVBESzRmR2UwQTN1UWp6QUR0LWx0V2FlU0FLLTkwaUJZel9icWs2UTlmdnQxajBaY1A4c1Rrb0pUaWNMV2htY0NCV1JZM19DOVlKQQ?oc=5"
-        }
-      ],
-      "id": "c4c9b45fec39",
-      "cluster_id": "c4c9b45fec39",
-      "heat_score": 44,
+      "heat_score": 42,
       "heat_label": "steady"
     },
     {
@@ -2141,10 +2617,9 @@
       "reddit_comments": 0,
       "sources": [
         "https://opencritic.com",
-        "https://gamerant.com",
-        "https://tech.yahoo.com"
+        "https://gamerant.com"
       ],
-      "source_count": 3,
+      "source_count": 2,
       "source_links": [
         {
           "source": "https://opencritic.com",
@@ -2153,15 +2628,11 @@
         {
           "source": "https://gamerant.com",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4WlRHSUt6cHNheHRob2JzWjFXYm1tREF2Z3F4ckZYemVNSEd3TkxHSUJtTXpPOGZpM1gzdkI3clVtSW9sdEJLcVdMT05zZU5BMWl3S3E2VlZqcDdhU1ZUUFJGeVZfR0d1Z0RHN0JRVFJUUlNRTkE?oc=5"
-        },
-        {
-          "source": "https://tech.yahoo.com",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWmp2OU5NcUtiZ0gtZF9SMXQ1bnNmLW5rVnpabkhydWdXdXpQTGJqSlh2cmFsYXNHTVRsaGF0bHdGMTlMbnBDNVVLZnhPQmZESkR2c21JeDBsaU9MaC1DY1gxbnF5TC1zVnhyaWhPSm9lUl9DV3p2SjVFWUlDVWFxWE9Zb0ZiVlAyeDZwelVqcWNGenc?oc=5"
         }
       ],
       "id": "c148939f8061",
       "cluster_id": "c148939f8061",
-      "heat_score": 57,
+      "heat_score": 51,
       "heat_label": "rising"
     },
     {
@@ -2197,7 +2668,7 @@
       ],
       "id": "7df35e089776",
       "cluster_id": "7df35e089776",
-      "heat_score": 45,
+      "heat_score": 43,
       "heat_label": "steady"
     },
     {
@@ -2231,7 +2702,7 @@
       ],
       "id": "956b67f0c21f",
       "cluster_id": "956b67f0c21f",
-      "heat_score": 43,
+      "heat_score": 41,
       "heat_label": "steady"
     },
     {
@@ -2265,7 +2736,7 @@
       ],
       "id": "b808b8544e40",
       "cluster_id": "b808b8544e40",
-      "heat_score": 43,
+      "heat_score": 41,
       "heat_label": "steady"
     },
     {
@@ -2301,7 +2772,7 @@
       ],
       "id": "44645e262425",
       "cluster_id": "44645e262425",
-      "heat_score": 43,
+      "heat_score": 41,
       "heat_label": "steady"
     },
     {
@@ -2340,7 +2811,7 @@
       ],
       "id": "4ca0412584cc",
       "cluster_id": "4ca0412584cc",
-      "heat_score": 47,
+      "heat_score": 46,
       "heat_label": "steady"
     },
     {
@@ -2374,7 +2845,41 @@
       ],
       "id": "d2711767190f",
       "cluster_id": "d2711767190f",
-      "heat_score": 45,
+      "heat_score": 43,
+      "heat_label": "steady"
+    },
+    {
+      "title": "For Dune: Awakening, 2027 is 'Year of the Fremen', and Funcom announces Companions Are Coming - MMORPG.com",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVktwQVg2Mm5IUlhnZW81cWktTEtjcjNzalhlSlF2VGUxcWJfZlBMNTZnTnd5ZVFiWVhDSWE2aldramRNRjVOd29wck5kcUpIMkVIdWtPTUxpeWlfVGFmLXQtUnFDY08teWNGZHdfaDY2UnRVaDB5dENEZWJNMnZFSE5LcTJtUEJSNEU5RkZZRk53bkRBbjlxUTVmZkpWbjlpeEs5Ymw3aFozYzQwR1RpcTgtNGJ0RnBYOXJGZE5DNEhONVBsM1HSAdIBQVVfeXFMUF9kM3dBUUtBQzRGYmZCanJkSmpFVVVpUnR5YXRIbENDcFVFVVRvdmpleTkzbmQ3a3hHU1k5bm95MDlRQ2pjWHRiYzBlRnFuTTYxWFFKb29SUk9iS3UxWFA4YjNYOGYzbUdxTjB6SFc2WWxxXzVpQWJXMTZCY2hWc0RfT0x4ejM0eWVTNDVtLWdlOUU0MVBtSEdiNGljQTYxaDgwd0c1ak5aNGJ2Mmo2Q01OWWU4T3BMM0R6d2FzV2JmYUFrMUR5eXJNLUV3ZzFPWDl3?oc=5",
+      "summary": "For Dune: Awakening, 2027 is 'Year of the Fremen', and Funcom announces Companions Are Coming MMORPG.com",
+      "source": "https://www.mmorpg.com",
+      "author": "https://www.mmorpg.com",
+      "published": "2026-12-21T16:45:00+00:00",
+      "image": "",
+      "images": [],
+      "video_url": "",
+      "category": "community",
+      "game_modes": [
+        "retail"
+      ],
+      "event_date": null,
+      "credibility": "reported",
+      "is_rumor": false,
+      "reddit_score": 0,
+      "reddit_comments": 0,
+      "sources": [
+        "https://www.mmorpg.com"
+      ],
+      "source_count": 1,
+      "source_links": [
+        {
+          "source": "https://www.mmorpg.com",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVktwQVg2Mm5IUlhnZW81cWktTEtjcjNzalhlSlF2VGUxcWJfZlBMNTZnTnd5ZVFiWVhDSWE2aldramRNRjVOd29wck5kcUpIMkVIdWtPTUxpeWlfVGFmLXQtUnFDY08teWNGZHdfaDY2UnRVaDB5dENEZWJNMnZFSE5LcTJtUEJSNEU5RkZZRk53bkRBbjlxUTVmZkpWbjlpeEs5Ymw3aFozYzQwR1RpcTgtNGJ0RnBYOXJGZE5DNEhONVBsM1HSAdIBQVVfeXFMUF9kM3dBUUtBQzRGYmZCanJkSmpFVVVpUnR5YXRIbENDcFVFVVRvdmpleTkzbmQ3a3hHU1k5bm95MDlRQ2pjWHRiYzBlRnFuTTYxWFFKb29SUk9iS3UxWFA4YjNYOGYzbUdxTjB6SFc2WWxxXzVpQWJXMTZCY2hWc0RfT0x4ejM0eWVTNDVtLWdlOUU0MVBtSEdiNGljQTYxaDgwd0c1ak5aNGJ2Mmo2Q01OWWU4T3BMM0R6d2FzV2JmYUFrMUR5eXJNLUV3ZzFPWDl3?oc=5"
+        }
+      ],
+      "id": "ff551e281ae5",
+      "cluster_id": "ff551e281ae5",
+      "heat_score": 41,
       "heat_label": "steady"
     },
     {
@@ -2408,7 +2913,7 @@
       ],
       "id": "ff95dcd6693d",
       "cluster_id": "ff95dcd6693d",
-      "heat_score": 42,
+      "heat_score": 41,
       "heat_label": "steady"
     },
     {
@@ -2442,7 +2947,7 @@
       ],
       "id": "ba5ae1f29e35",
       "cluster_id": "ba5ae1f29e35",
-      "heat_score": 42,
+      "heat_score": 40,
       "heat_label": "steady"
     },
     {
@@ -2476,7 +2981,7 @@
       ],
       "id": "2c4baf2ef5f0",
       "cluster_id": "2c4baf2ef5f0",
-      "heat_score": 42,
+      "heat_score": 40,
       "heat_label": "steady"
     },
     {
@@ -2510,7 +3015,7 @@
       ],
       "id": "9d20476c33cb",
       "cluster_id": "9d20476c33cb",
-      "heat_score": 42,
+      "heat_score": 40,
       "heat_label": "steady"
     },
     {
@@ -2544,7 +3049,7 @@
       ],
       "id": "38227f9a087a",
       "cluster_id": "38227f9a087a",
-      "heat_score": 42,
+      "heat_score": 40,
       "heat_label": "steady"
     },
     {
@@ -2578,7 +3083,7 @@
       ],
       "id": "623b7e3d9245",
       "cluster_id": "623b7e3d9245",
-      "heat_score": 42,
+      "heat_score": 40,
       "heat_label": "steady"
     },
     {
@@ -2612,7 +3117,7 @@
       ],
       "id": "30f132978349",
       "cluster_id": "30f132978349",
-      "heat_score": 44,
+      "heat_score": 42,
       "heat_label": "steady"
     },
     {
@@ -2648,7 +3153,7 @@
       ],
       "id": "6548da7e2589",
       "cluster_id": "6548da7e2589",
-      "heat_score": 44,
+      "heat_score": 42,
       "heat_label": "steady"
     },
     {
@@ -2682,7 +3187,7 @@
       ],
       "id": "94cd37a2d0b4",
       "cluster_id": "94cd37a2d0b4",
-      "heat_score": 41,
+      "heat_score": 40,
       "heat_label": "steady"
     },
     {
@@ -2716,7 +3221,7 @@
       ],
       "id": "4b863af1ed5b",
       "cluster_id": "4b863af1ed5b",
-      "heat_score": 41,
+      "heat_score": 39,
       "heat_label": "steady"
     },
     {
@@ -2750,7 +3255,7 @@
       ],
       "id": "32ec9f186dc5",
       "cluster_id": "32ec9f186dc5",
-      "heat_score": 41,
+      "heat_score": 39,
       "heat_label": "steady"
     },
     {
@@ -2784,7 +3289,7 @@
       ],
       "id": "2db21ca845f5",
       "cluster_id": "2db21ca845f5",
-      "heat_score": 40,
+      "heat_score": 38,
       "heat_label": "steady"
     },
     {
@@ -2818,7 +3323,7 @@
       ],
       "id": "b84dfc23c036",
       "cluster_id": "b84dfc23c036",
-      "heat_score": 39,
+      "heat_score": 37,
       "heat_label": "steady"
     },
     {
@@ -2852,7 +3357,7 @@
       ],
       "id": "0f25022045e2",
       "cluster_id": "0f25022045e2",
-      "heat_score": 39,
+      "heat_score": 37,
       "heat_label": "steady"
     },
     {
@@ -2887,7 +3392,7 @@
       ],
       "id": "2b5b8ec7c388",
       "cluster_id": "2b5b8ec7c388",
-      "heat_score": 41,
+      "heat_score": 39,
       "heat_label": "steady"
     },
     {
@@ -2921,7 +3426,7 @@
       ],
       "id": "d379f0a5ec6a",
       "cluster_id": "d379f0a5ec6a",
-      "heat_score": 41,
+      "heat_score": 39,
       "heat_label": "steady"
     },
     {
@@ -2955,7 +3460,7 @@
       ],
       "id": "39fb83d17ed7",
       "cluster_id": "39fb83d17ed7",
-      "heat_score": 39,
+      "heat_score": 37,
       "heat_label": "steady"
     },
     {
@@ -2989,7 +3494,7 @@
       ],
       "id": "494c27a5f33c",
       "cluster_id": "494c27a5f33c",
-      "heat_score": 41,
+      "heat_score": 39,
       "heat_label": "steady"
     },
     {
@@ -3023,7 +3528,7 @@
       ],
       "id": "b9ed07a3ec35",
       "cluster_id": "b9ed07a3ec35",
-      "heat_score": 41,
+      "heat_score": 39,
       "heat_label": "steady"
     },
     {
@@ -3057,7 +3562,7 @@
       ],
       "id": "4fd57556f93c",
       "cluster_id": "4fd57556f93c",
-      "heat_score": 41,
+      "heat_score": 39,
       "heat_label": "steady"
     },
     {
@@ -3091,7 +3596,7 @@
       ],
       "id": "cfb2ad5a4681",
       "cluster_id": "cfb2ad5a4681",
-      "heat_score": 39,
+      "heat_score": 37,
       "heat_label": "steady"
     },
     {
@@ -3125,7 +3630,7 @@
       ],
       "id": "4462440a33bd",
       "cluster_id": "4462440a33bd",
-      "heat_score": 39,
+      "heat_score": 37,
       "heat_label": "steady"
     },
     {
@@ -3159,7 +3664,7 @@
       ],
       "id": "3129414e2aeb",
       "cluster_id": "3129414e2aeb",
-      "heat_score": 41,
+      "heat_score": 39,
       "heat_label": "steady"
     },
     {
@@ -3193,7 +3698,7 @@
       ],
       "id": "0c55b852e276",
       "cluster_id": "0c55b852e276",
-      "heat_score": 41,
+      "heat_score": 39,
       "heat_label": "steady"
     },
     {
@@ -3227,7 +3732,7 @@
       ],
       "id": "f20e9a672293",
       "cluster_id": "f20e9a672293",
-      "heat_score": 39,
+      "heat_score": 37,
       "heat_label": "steady"
     },
     {
@@ -3261,7 +3766,7 @@
       ],
       "id": "b941cc2e36e5",
       "cluster_id": "b941cc2e36e5",
-      "heat_score": 41,
+      "heat_score": 39,
       "heat_label": "steady"
     },
     {
@@ -3295,7 +3800,7 @@
       ],
       "id": "28c1a1858764",
       "cluster_id": "28c1a1858764",
-      "heat_score": 37,
+      "heat_score": 35,
       "heat_label": "steady"
     },
     {
@@ -3329,7 +3834,7 @@
       ],
       "id": "d1c1b8c368c4",
       "cluster_id": "d1c1b8c368c4",
-      "heat_score": 37,
+      "heat_score": 35,
       "heat_label": "steady"
     },
     {
@@ -3363,7 +3868,7 @@
       ],
       "id": "2494aa25b354",
       "cluster_id": "2494aa25b354",
-      "heat_score": 37,
+      "heat_score": 35,
       "heat_label": "steady"
     },
     {
@@ -3397,7 +3902,7 @@
       ],
       "id": "c16c4d995471",
       "cluster_id": "c16c4d995471",
-      "heat_score": 36,
+      "heat_score": 34,
       "heat_label": "steady"
     },
     {
@@ -3433,7 +3938,7 @@
       ],
       "id": "49119c83b803",
       "cluster_id": "49119c83b803",
-      "heat_score": 37,
+      "heat_score": 35,
       "heat_label": "steady"
     },
     {
@@ -3469,7 +3974,7 @@
       ],
       "id": "6c0ed5a7660a",
       "cluster_id": "6c0ed5a7660a",
-      "heat_score": 33,
+      "heat_score": 32,
       "heat_label": "steady"
     },
     {
@@ -3503,7 +4008,7 @@
       ],
       "id": "b0a5e51e6918",
       "cluster_id": "b0a5e51e6918",
-      "heat_score": 33,
+      "heat_score": 31,
       "heat_label": "steady"
     },
     {
@@ -3542,75 +4047,7 @@
       ],
       "id": "0a532c4065a3",
       "cluster_id": "0a532c4065a3",
-      "heat_score": 39,
-      "heat_label": "steady"
-    },
-    {
-      "title": "Xbox Plans Halo Film, Warcraft Series, Call of Duty Movie - destroy all fanboys!",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcTdXdU9fM29MYkhFdVdydUdyS1JpNzRGTTNRNXFzYlZKZ0Z2OXRXR2dZTHg4cXJYNG03eW94cW5WcjJRM1BrMzZPcHlDN3I2Qjc0QXhnR1ZKdlY5bURPaU5RVjNxRHJRVkVzbmRvWHBUY25NUTJ6TE12bDlyYVJvbkY5cmUzZDh5UEE?oc=5",
-      "summary": "Xbox Plans Halo Film, Warcraft Series, Call of Duty Movie destroy all fanboys!",
-      "source": "https://fanboydestroy.com",
-      "author": "https://fanboydestroy.com",
-      "published": "2026-12-20T12:00:30+00:00",
-      "image": "",
-      "images": [],
-      "video_url": "",
-      "category": "community",
-      "game_modes": [
-        "retail"
-      ],
-      "event_date": null,
-      "credibility": "reported",
-      "is_rumor": false,
-      "reddit_score": 0,
-      "reddit_comments": 0,
-      "sources": [
-        "https://fanboydestroy.com"
-      ],
-      "source_count": 1,
-      "source_links": [
-        {
-          "source": "https://fanboydestroy.com",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcTdXdU9fM29MYkhFdVdydUdyS1JpNzRGTTNRNXFzYlZKZ0Z2OXRXR2dZTHg4cXJYNG03eW94cW5WcjJRM1BrMzZPcHlDN3I2Qjc0QXhnR1ZKdlY5bURPaU5RVjNxRHJRVkVzbmRvWHBUY25NUTJ6TE12bDlyYVJvbkY5cmUzZDh5UEE?oc=5"
-        }
-      ],
-      "id": "d41b7dde77c0",
-      "cluster_id": "d41b7dde77c0",
-      "heat_score": 32,
-      "heat_label": "steady"
-    },
-    {
-      "title": "‘Halo’ Movie and ‘Warcraft’ TV Series Officially on the Way in Major Xbox and Skydance Deal - Screen Realm",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Ka0t1X3hXbHIxRVhzQlp3OGhpcm1jaW9XanphX0dPV3JIRWxfWkVoVXY4b2p0MDFOcmwzTm1ydkdmUXY3dlUwNGdxTjduSGVlSU1zZGFmcWQtUV9OeFRwNEk3bURLb292Z01sWHU0TDZXeThIRzIwTU9VS1lDdw?oc=5",
-      "summary": "‘Halo’ Movie and ‘Warcraft’ TV Series Officially on the Way in Major Xbox and Skydance Deal Screen Realm",
-      "source": "https://screenrealm.com",
-      "author": "https://screenrealm.com",
-      "published": "2026-12-20T11:53:19+00:00",
-      "image": "",
-      "images": [],
-      "video_url": "",
-      "category": "community",
-      "game_modes": [
-        "retail"
-      ],
-      "event_date": null,
-      "credibility": "reported",
-      "is_rumor": false,
-      "reddit_score": 0,
-      "reddit_comments": 0,
-      "sources": [
-        "https://screenrealm.com"
-      ],
-      "source_count": 1,
-      "source_links": [
-        {
-          "source": "https://screenrealm.com",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Ka0t1X3hXbHIxRVhzQlp3OGhpcm1jaW9XanphX0dPV3JIRWxfWkVoVXY4b2p0MDFOcmwzTm1ydkdmUXY3dlUwNGdxTjduSGVlSU1zZGFmcWQtUV9OeFRwNEk3bURLb292Z01sWHU0TDZXeThIRzIwTU9VS1lDdw?oc=5"
-        }
-      ],
-      "id": "eb3168b5d2c3",
-      "cluster_id": "eb3168b5d2c3",
-      "heat_score": 32,
+      "heat_score": 37,
       "heat_label": "steady"
     },
     {
@@ -3644,7 +4081,7 @@
       ],
       "id": "1b63495b0d6d",
       "cluster_id": "1b63495b0d6d",
-      "heat_score": 32,
+      "heat_score": 30,
       "heat_label": "steady"
     },
     {
@@ -3678,7 +4115,7 @@
       ],
       "id": "32f37e5b1e62",
       "cluster_id": "32f37e5b1e62",
-      "heat_score": 32,
+      "heat_score": 30,
       "heat_label": "steady"
     },
     {
@@ -3712,7 +4149,7 @@
       ],
       "id": "b28cec4166eb",
       "cluster_id": "b28cec4166eb",
-      "heat_score": 32,
+      "heat_score": 30,
       "heat_label": "steady"
     },
     {
@@ -3746,7 +4183,7 @@
       ],
       "id": "2405200a7459",
       "cluster_id": "2405200a7459",
-      "heat_score": 32,
+      "heat_score": 30,
       "heat_label": "steady"
     },
     {
@@ -3780,7 +4217,41 @@
       ],
       "id": "02746941bfcb",
       "cluster_id": "02746941bfcb",
-      "heat_score": 31,
+      "heat_score": 29,
+      "heat_label": "steady"
+    },
+    {
+      "title": "How to play Schedule 1 Beta & get updates early - Dexerto",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNmhFc3dRSFBOVTZTa2JkbjFjRVFfNUowWkt0OXppRkJZSmZjeDFoUER3aG8yLTAxLWk3RjNiT0NwaVVJVThjODFPN0JLRjVaSmt6NW44RDBLT2xDSTlYNV9QaEVyYWlHSENncHZwOHN4M3NoSWp3NldJbWtHSEFUbm5SaGFaSDN0Z2JRaDdB?oc=5",
+      "summary": "How to play Schedule 1 Beta & get updates early Dexerto",
+      "source": "https://www.dexerto.com",
+      "author": "https://www.dexerto.com",
+      "published": "2026-12-20T08:00:00+00:00",
+      "image": "",
+      "images": [],
+      "video_url": "",
+      "category": "event",
+      "game_modes": [
+        "retail"
+      ],
+      "event_date": null,
+      "credibility": "reported",
+      "is_rumor": false,
+      "reddit_score": 0,
+      "reddit_comments": 0,
+      "sources": [
+        "https://www.dexerto.com"
+      ],
+      "source_count": 1,
+      "source_links": [
+        {
+          "source": "https://www.dexerto.com",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNmhFc3dRSFBOVTZTa2JkbjFjRVFfNUowWkt0OXppRkJZSmZjeDFoUER3aG8yLTAxLWk3RjNiT0NwaVVJVThjODFPN0JLRjVaSmt6NW44RDBLT2xDSTlYNV9QaEVyYWlHSENncHZwOHN4M3NoSWp3NldJbWtHSEFUbm5SaGFaSDN0Z2JRaDdB?oc=5"
+        }
+      ],
+      "id": "8c11fbfe20f6",
+      "cluster_id": "8c11fbfe20f6",
+      "heat_score": 29,
       "heat_label": "steady"
     },
     {
@@ -3814,7 +4285,7 @@
       ],
       "id": "e998045a652f",
       "cluster_id": "e998045a652f",
-      "heat_score": 29,
+      "heat_score": 27,
       "heat_label": "steady"
     },
     {
@@ -3848,41 +4319,7 @@
       ],
       "id": "12668e058648",
       "cluster_id": "12668e058648",
-      "heat_score": 31,
-      "heat_label": "steady"
-    },
-    {
-      "title": "World of Warcraft: Forever Players Find S-Tier Paladin Farming Build - IMDb",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WMExGOERSSGtWY051cUNWRlc0OUdwTmpXWDJydHJDSjZhOWdCa2cya09Tb2JJWHY5aXhSb0pOQnNsZzY1NFl2WHpoYlNvOUlWMXNlRmFFZUdVZ0tDYUdCTWY4Y2dlRjA?oc=5",
-      "summary": "World of Warcraft: Forever Players Find S-Tier Paladin Farming Build IMDb",
-      "source": "https://www.imdb.com",
-      "author": "https://www.imdb.com",
-      "published": "2026-12-19T21:58:33+00:00",
-      "image": "",
-      "images": [],
-      "video_url": "",
-      "category": "community",
-      "game_modes": [
-        "retail"
-      ],
-      "event_date": null,
-      "credibility": "reported",
-      "is_rumor": false,
-      "reddit_score": 0,
-      "reddit_comments": 0,
-      "sources": [
-        "https://www.imdb.com"
-      ],
-      "source_count": 1,
-      "source_links": [
-        {
-          "source": "https://www.imdb.com",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WMExGOERSSGtWY051cUNWRlc0OUdwTmpXWDJydHJDSjZhOWdCa2cya09Tb2JJWHY5aXhSb0pOQnNsZzY1NFl2WHpoYlNvOUlWMXNlRmFFZUdVZ0tDYUdCTWY4Y2dlRjA?oc=5"
-        }
-      ],
-      "id": "5441da0c6958",
-      "cluster_id": "5441da0c6958",
-      "heat_score": 27,
+      "heat_score": 29,
       "heat_label": "steady"
     },
     {
@@ -3916,7 +4353,7 @@
       ],
       "id": "7c569936d190",
       "cluster_id": "7c569936d190",
-      "heat_score": 27,
+      "heat_score": 25,
       "heat_label": "steady"
     },
     {
@@ -3951,7 +4388,7 @@
       ],
       "id": "2a1f704cd4e4",
       "cluster_id": "2a1f704cd4e4",
-      "heat_score": 27,
+      "heat_score": 25,
       "heat_label": "steady"
     },
     {
@@ -3985,7 +4422,7 @@
       ],
       "id": "5c4c3d1f0fad",
       "cluster_id": "5c4c3d1f0fad",
-      "heat_score": 27,
+      "heat_score": 25,
       "heat_label": "steady"
     },
     {
@@ -4024,7 +4461,7 @@
       ],
       "id": "d27351f0ac57",
       "cluster_id": "d27351f0ac57",
-      "heat_score": 32,
+      "heat_score": 30,
       "heat_label": "steady"
     },
     {
@@ -4058,7 +4495,7 @@
       ],
       "id": "efa3d8a9f483",
       "cluster_id": "efa3d8a9f483",
-      "heat_score": 27,
+      "heat_score": 25,
       "heat_label": "steady"
     },
     {
@@ -4092,7 +4529,7 @@
       ],
       "id": "5ad5e337ecb2",
       "cluster_id": "5ad5e337ecb2",
-      "heat_score": 27,
+      "heat_score": 25,
       "heat_label": "steady"
     },
     {
@@ -4127,7 +4564,7 @@
       ],
       "id": "df036afe3d2e",
       "cluster_id": "df036afe3d2e",
-      "heat_score": 27,
+      "heat_score": 25,
       "heat_label": "steady"
     },
     {
@@ -4161,7 +4598,7 @@
       ],
       "id": "21c60f2de246",
       "cluster_id": "21c60f2de246",
-      "heat_score": 27,
+      "heat_score": 25,
       "heat_label": "steady"
     },
     {
@@ -4197,7 +4634,7 @@
       ],
       "id": "d3dde2499c54",
       "cluster_id": "d3dde2499c54",
-      "heat_score": 28,
+      "heat_score": 27,
       "heat_label": "steady"
     },
     {
@@ -4241,41 +4678,7 @@
       ],
       "id": "e467e8015b17",
       "cluster_id": "e467e8015b17",
-      "heat_score": 37,
-      "heat_label": "steady"
-    },
-    {
-      "title": "Skydance and Xbox Set 'Halo' Movie, 'Warcraft' Series - Animation World Network",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNSmxmbjQxUDlwVmFEeFJHclQ0eTNSbmtOODF4cFc1bTRtOWp5QzdxUjJ6b3JYUDk1WG9KaDlhUlN5NkxQWGZmbUE1b1F4cWd1SnpJVS1aT0N4bWFnZzZfMUF5MXl6UXVFTEh3UEpxWFFvdEt3MDBwTWtTV3d4dw?oc=5",
-      "summary": "Skydance and Xbox Set 'Halo' Movie, 'Warcraft' Series Animation World Network",
-      "source": "https://www.awn.com",
-      "author": "https://www.awn.com",
-      "published": "2026-12-19T17:06:03+00:00",
-      "image": "",
-      "images": [],
-      "video_url": "",
-      "category": "art",
-      "game_modes": [
-        "retail"
-      ],
-      "event_date": null,
-      "credibility": "reported",
-      "is_rumor": false,
-      "reddit_score": 0,
-      "reddit_comments": 0,
-      "sources": [
-        "https://www.awn.com"
-      ],
-      "source_count": 1,
-      "source_links": [
-        {
-          "source": "https://www.awn.com",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNSmxmbjQxUDlwVmFEeFJHclQ0eTNSbmtOODF4cFc1bTRtOWp5QzdxUjJ6b3JYUDk1WG9KaDlhUlN5NkxQWGZmbUE1b1F4cWd1SnpJVS1aT0N4bWFnZzZfMUF5MXl6UXVFTEh3UEpxWFFvdEt3MDBwTWtTV3d4dw?oc=5"
-        }
-      ],
-      "id": "13fb006ffbfa",
-      "cluster_id": "13fb006ffbfa",
-      "heat_score": 26,
+      "heat_score": 35,
       "heat_label": "steady"
     },
     {
@@ -4309,7 +4712,7 @@
       ],
       "id": "8099cae83c02",
       "cluster_id": "8099cae83c02",
-      "heat_score": 26,
+      "heat_score": 24,
       "heat_label": "steady"
     },
     {
@@ -4343,7 +4746,7 @@
       ],
       "id": "e3189ba3dc2c",
       "cluster_id": "e3189ba3dc2c",
-      "heat_score": 26,
+      "heat_score": 24,
       "heat_label": "steady"
     },
     {
@@ -4377,7 +4780,7 @@
       ],
       "id": "d929d18e33dc",
       "cluster_id": "d929d18e33dc",
-      "heat_score": 26,
+      "heat_score": 24,
       "heat_label": "steady"
     },
     {
@@ -4411,7 +4814,7 @@
       ],
       "id": "78e994d6cdf0",
       "cluster_id": "78e994d6cdf0",
-      "heat_score": 26,
+      "heat_score": 24,
       "heat_label": "steady"
     },
     {
@@ -4445,7 +4848,7 @@
       ],
       "id": "f7001d2d4334",
       "cluster_id": "f7001d2d4334",
-      "heat_score": 25,
+      "heat_score": 24,
       "heat_label": "steady"
     },
     {
@@ -4479,7 +4882,7 @@
       ],
       "id": "8727e03bfcf3",
       "cluster_id": "8727e03bfcf3",
-      "heat_score": 27,
+      "heat_score": 25,
       "heat_label": "steady"
     },
     {
@@ -4513,7 +4916,7 @@
       ],
       "id": "8483e6c8f92d",
       "cluster_id": "8483e6c8f92d",
-      "heat_score": 27,
+      "heat_score": 25,
       "heat_label": "steady"
     },
     {
@@ -4549,7 +4952,41 @@
       ],
       "id": "9f025a585d58",
       "cluster_id": "9f025a585d58",
-      "heat_score": 27,
+      "heat_score": 25,
+      "heat_label": "steady"
+    },
+    {
+      "title": "Warcraft TV series announced with Fallout producers - Xboxygen",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRm5ucjBBLWRmV2ZURTZpZFE5eVZ4eUlIR1lHbEVWWjY2OTFOVTc2bnA3MzFwZW96dXFicnBIYlI5MUpHN0JWeEZZRllZUnI1Uk5yUFkwRFFFaW5QSnJMQWR3VTZFbEVHSXF1QXF3ZTJPYTJOUTFmYmljb2hQZEJCSnZXX2hnWjB6S2Nwby1UZzdDcUxzOWpQU2ZB?oc=5",
+      "summary": "Warcraft TV series announced with Fallout producers Xboxygen",
+      "source": "https://www.xboxygen.com",
+      "author": "https://www.xboxygen.com",
+      "published": "2026-12-19T14:44:30+00:00",
+      "image": "",
+      "images": [],
+      "video_url": "",
+      "category": "community",
+      "game_modes": [
+        "retail"
+      ],
+      "event_date": null,
+      "credibility": "reported",
+      "is_rumor": false,
+      "reddit_score": 0,
+      "reddit_comments": 0,
+      "sources": [
+        "https://www.xboxygen.com"
+      ],
+      "source_count": 1,
+      "source_links": [
+        {
+          "source": "https://www.xboxygen.com",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRm5ucjBBLWRmV2ZURTZpZFE5eVZ4eUlIR1lHbEVWWjY2OTFOVTc2bnA3MzFwZW96dXFicnBIYlI5MUpHN0JWeEZZRllZUnI1Uk5yUFkwRFFFaW5QSnJMQWR3VTZFbEVHSXF1QXF3ZTJPYTJOUTFmYmljb2hQZEJCSnZXX2hnWjB6S2Nwby1UZzdDcUxzOWpQU2ZB?oc=5"
+        }
+      ],
+      "id": "fb674e3f0230",
+      "cluster_id": "fb674e3f0230",
+      "heat_score": 23,
       "heat_label": "steady"
     },
     {
@@ -4583,7 +5020,7 @@
       ],
       "id": "fffcebc78831",
       "cluster_id": "fffcebc78831",
-      "heat_score": 25,
+      "heat_score": 23,
       "heat_label": "steady"
     },
     {
@@ -4617,7 +5054,7 @@
       ],
       "id": "607d1a3c3e8b",
       "cluster_id": "607d1a3c3e8b",
-      "heat_score": 25,
+      "heat_score": 23,
       "heat_label": "steady"
     },
     {
@@ -4651,7 +5088,7 @@
       ],
       "id": "344e88b55392",
       "cluster_id": "344e88b55392",
-      "heat_score": 25,
+      "heat_score": 23,
       "heat_label": "steady"
     },
     {
@@ -4685,7 +5122,7 @@
       ],
       "id": "63489da4ef71",
       "cluster_id": "63489da4ef71",
-      "heat_score": 24,
+      "heat_score": 23,
       "heat_label": "steady"
     },
     {
@@ -4719,7 +5156,7 @@
       ],
       "id": "069515ac7f27",
       "cluster_id": "069515ac7f27",
-      "heat_score": 24,
+      "heat_score": 23,
       "heat_label": "steady"
     },
     {
@@ -4753,7 +5190,7 @@
       ],
       "id": "d64dff9a7892",
       "cluster_id": "d64dff9a7892",
-      "heat_score": 26,
+      "heat_score": 24,
       "heat_label": "steady"
     },
     {
@@ -4787,7 +5224,7 @@
       ],
       "id": "146bb619a390",
       "cluster_id": "146bb619a390",
-      "heat_score": 24,
+      "heat_score": 22,
       "heat_label": "steady"
     },
     {
@@ -4821,7 +5258,7 @@
       ],
       "id": "8514b8078ebd",
       "cluster_id": "8514b8078ebd",
-      "heat_score": 24,
+      "heat_score": 22,
       "heat_label": "steady"
     },
     {
@@ -4855,7 +5292,7 @@
       ],
       "id": "0dd43ca1ce35",
       "cluster_id": "0dd43ca1ce35",
-      "heat_score": 24,
+      "heat_score": 22,
       "heat_label": "steady"
     },
     {
@@ -4889,7 +5326,7 @@
       ],
       "id": "2ec471b478e2",
       "cluster_id": "2ec471b478e2",
-      "heat_score": 23,
+      "heat_score": 21,
       "heat_label": "steady"
     },
     {
@@ -4923,20 +5360,20 @@
       ],
       "id": "2e0166ca535d",
       "cluster_id": "2e0166ca535d",
-      "heat_score": 23,
+      "heat_score": 21,
       "heat_label": "steady"
     },
     {
-      "title": "Warcraft TV series announced with Fallout producers - Xboxygen",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd0tzUmhJRXNaMXF5MWwxVm5YWFFJbHZESm5PbTBreGZ0WmgxMnhlRVdOVE1LMU5XRmJiZExlcnF4Tk56OVFBMmYxLW05SGJKVzJrN1U1UUowOWJOTlF0M0xsZlFocE9mbzdkMVkwT0hvbC1WNzJuTXhUNC0xb2M0MHlrQ2dOb0FURnhmYVhVTkdQNUc3aWJ3bFF3?oc=5",
-      "summary": "Warcraft TV series announced with Fallout producers Xboxygen",
-      "source": "https://www.xboxygen.com",
-      "author": "https://www.xboxygen.com",
-      "published": "2026-12-19T08:29:08+00:00",
+      "title": "WoW: Forever Hotfixes - December 18, 2026 — World of Warcraft — Blizzard News - Blizzard News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNUw0QjhqQXN1MWFGdnM5YUJ4RVQyMkRlTnJ1aUNxX24wUVFrWGotQ3FCeTFXRmpSck1sb1l6SjdvZGswQzBFNjlaRGw1dVpFNW40cDNSLTN4X2I1aVo2WEMxZ1ZkRmJoWkVHb0dXZUtKTUNxNjNUSEE4Ymc0ZWhvTFk3Ymd6a1hQUTdBRy0zS1RCSGM0SDhxNVhRT2lRUllMSUtz?oc=5",
+      "summary": "WoW: Forever Hotfixes - December 18, 2026 — World of Warcraft — Blizzard News Blizzard News",
+      "source": "https://news.blizzard.com",
+      "author": "https://news.blizzard.com",
+      "published": "2026-12-19T08:30:00+00:00",
       "image": "",
       "images": [],
       "video_url": "",
-      "category": "community",
+      "category": "update",
       "game_modes": [
         "retail"
       ],
@@ -4946,18 +5383,18 @@
       "reddit_score": 0,
       "reddit_comments": 0,
       "sources": [
-        "https://www.xboxygen.com"
+        "https://news.blizzard.com"
       ],
       "source_count": 1,
       "source_links": [
         {
-          "source": "https://www.xboxygen.com",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd0tzUmhJRXNaMXF5MWwxVm5YWFFJbHZESm5PbTBreGZ0WmgxMnhlRVdOVE1LMU5XRmJiZExlcnF4Tk56OVFBMmYxLW05SGJKVzJrN1U1UUowOWJOTlF0M0xsZlFocE9mbzdkMVkwT0hvbC1WNzJuTXhUNC0xb2M0MHlrQ2dOb0FURnhmYVhVTkdQNUc3aWJ3bFF3?oc=5"
+          "source": "https://news.blizzard.com",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNUw0QjhqQXN1MWFGdnM5YUJ4RVQyMkRlTnJ1aUNxX24wUVFrWGotQ3FCeTFXRmpSck1sb1l6SjdvZGswQzBFNjlaRGw1dVpFNW40cDNSLTN4X2I1aVo2WEMxZ1ZkRmJoWkVHb0dXZUtKTUNxNjNUSEE4Ymc0ZWhvTFk3Ymd6a1hQUTdBRy0zS1RCSGM0SDhxNVhRT2lRUllMSUtz?oc=5"
         }
       ],
-      "id": "fb674e3f0230",
-      "cluster_id": "fb674e3f0230",
-      "heat_score": 23,
+      "id": "e933052bb445",
+      "cluster_id": "e933052bb445",
+      "heat_score": 21,
       "heat_label": "steady"
     },
     {
@@ -4991,7 +5428,51 @@
       ],
       "id": "fb5756130f8b",
       "cluster_id": "fb5756130f8b",
-      "heat_score": 27,
+      "heat_score": 25,
+      "heat_label": "steady"
+    },
+    {
+      "title": "‘Warcraft’ Series Officially in the Works From ‘Fallout’ Team - IMDb",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14bFRWdFJrclJWZXctUlkwTk8zMW9IVVBBRjNwZGpWUHBHOHJwNmpYWVFaMWlJNUtpU3hJQ0txb3VWVFRvdVN2VmFmcHVZc3lBVjU1M2dOMGRJb3pxWm1zVGdIaDlIczg?oc=5",
+      "summary": "‘Warcraft’ Series Officially in the Works From ‘Fallout’ Team IMDb",
+      "source": "https://www.imdb.com",
+      "author": "https://www.imdb.com",
+      "published": "2026-12-19T08:00:00+00:00",
+      "image": "",
+      "images": [],
+      "video_url": "",
+      "category": "community",
+      "game_modes": [
+        "retail"
+      ],
+      "event_date": null,
+      "credibility": "reported",
+      "is_rumor": false,
+      "reddit_score": 0,
+      "reddit_comments": 0,
+      "sources": [
+        "https://www.imdb.com",
+        "https://collider.com",
+        "https://www.yahoo.com"
+      ],
+      "source_count": 3,
+      "source_links": [
+        {
+          "source": "https://www.imdb.com",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14bFRWdFJrclJWZXctUlkwTk8zMW9IVVBBRjNwZGpWUHBHOHJwNmpYWVFaMWlJNUtpU3hJQ0txb3VWVFRvdVN2VmFmcHVZc3lBVjU1M2dOMGRJb3pxWm1zVGdIaDlIczg?oc=5"
+        },
+        {
+          "source": "https://collider.com",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ1J0VkV2VHA3NXh1WjJWYUI3QnZFbmhTTXloYUtNZVdsbTZjQmVpTFptZW9fUW56eF9hVk9DZl9xeUs2dnR5Q0lnRFdxNlBFWS1veEZtV3BiZTk5T0NGdEJlMTFnckxCM1R1LUJZaXdEYzI3UGxnR0FWdC1QVkpHZ0dNVWlWQQ?oc=5"
+        },
+        {
+          "source": "https://www.yahoo.com",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLVBHTTk4V2pWU1V4eWQ0RHRvbFFrdFlsdkE0b1pZVWlDODZ5bzZ2UFhMT2phSDZvLS1SM2w5NkhuVmJUQU1tRGdiUldWME1PWUZVU0F2UjRRa200bUVzaUZTdWFsRlB0V082U3MwYktocWp1NUdIMXp5Z2x0WWFDZ3lvX2RSWVpGWnRocE1uU21mQ3hCM2VRUktWLVFYVEFBNzQ3SkNn?oc=5"
+        }
+      ],
+      "id": "1116a191dc13",
+      "cluster_id": "1116a191dc13",
+      "heat_score": 30,
       "heat_label": "steady"
     },
     {
@@ -5025,7 +5506,7 @@
       ],
       "id": "ac8b43ca1ce9",
       "cluster_id": "ac8b43ca1ce9",
-      "heat_score": 23,
+      "heat_score": 21,
       "heat_label": "steady"
     },
     {
@@ -5059,7 +5540,41 @@
       ],
       "id": "80693ac087cb",
       "cluster_id": "80693ac087cb",
-      "heat_score": 23,
+      "heat_score": 21,
+      "heat_label": "steady"
+    },
+    {
+      "title": "FFXIV Pandaemonium: Anabaseios release date, item level requirements, more - Dexerto",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE15cV8zQms5WWZMX1V3MElRY01kNGJsTjlXQ3V5QXp6b1YtcUVwX1NhOENfb09CRUc3bFphSHVVb1NjeU16cVNJWXJCZ1BYb01vXzNfcjBIZDZaTUFxN3FpWDkzbEpxVy00VGRlTFhBelNJT0Vmd0NYQw?oc=5",
+      "summary": "FFXIV Pandaemonium: Anabaseios release date, item level requirements, more Dexerto",
+      "source": "https://www.dexerto.com",
+      "author": "https://www.dexerto.com",
+      "published": "2026-12-19T08:00:00+00:00",
+      "image": "",
+      "images": [],
+      "video_url": "",
+      "category": "event",
+      "game_modes": [
+        "retail"
+      ],
+      "event_date": null,
+      "credibility": "reported",
+      "is_rumor": false,
+      "reddit_score": 0,
+      "reddit_comments": 0,
+      "sources": [
+        "https://www.dexerto.com"
+      ],
+      "source_count": 1,
+      "source_links": [
+        {
+          "source": "https://www.dexerto.com",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE15cV8zQms5WWZMX1V3MElRY01kNGJsTjlXQ3V5QXp6b1YtcUVwX1NhOENfb09CRUc3bFphSHVVb1NjeU16cVNJWXJCZ1BYb01vXzNfcjBIZDZaTUFxN3FpWDkzbEpxVy00VGRlTFhBelNJT0Vmd0NYQw?oc=5"
+        }
+      ],
+      "id": "12f85e7f79f8",
+      "cluster_id": "12f85e7f79f8",
+      "heat_score": 21,
       "heat_label": "steady"
     },
     {
@@ -5093,7 +5608,7 @@
       ],
       "id": "38d959c2b075",
       "cluster_id": "38d959c2b075",
-      "heat_score": 26,
+      "heat_score": 25,
       "heat_label": "steady"
     },
     {
@@ -5128,7 +5643,7 @@
       ],
       "id": "700b60c16f78",
       "cluster_id": "700b60c16f78",
-      "heat_score": 24,
+      "heat_score": 22,
       "heat_label": "steady"
     },
     {
@@ -5164,7 +5679,7 @@
       ],
       "id": "9e5cc2d886be",
       "cluster_id": "9e5cc2d886be",
-      "heat_score": 22,
+      "heat_score": 20,
       "heat_label": "steady"
     },
     {
@@ -5198,7 +5713,7 @@
       ],
       "id": "3be60a83fd00",
       "cluster_id": "3be60a83fd00",
-      "heat_score": 22,
+      "heat_score": 20,
       "heat_label": "steady"
     },
     {
@@ -5233,7 +5748,7 @@
       ],
       "id": "8f31bf76cd01",
       "cluster_id": "8f31bf76cd01",
-      "heat_score": 22,
+      "heat_score": 20,
       "heat_label": "steady"
     },
     {
@@ -5267,7 +5782,7 @@
       ],
       "id": "454be7a54031",
       "cluster_id": "454be7a54031",
-      "heat_score": 22,
+      "heat_score": 20,
       "heat_label": "steady"
     },
     {
@@ -5301,7 +5816,7 @@
       ],
       "id": "9fa756bc6495",
       "cluster_id": "9fa756bc6495",
-      "heat_score": 21,
+      "heat_score": 20,
       "heat_label": "steady"
     },
     {
@@ -5335,46 +5850,7 @@
       ],
       "id": "50e8cbdd0405",
       "cluster_id": "50e8cbdd0405",
-      "heat_score": 21,
-      "heat_label": "steady"
-    },
-    {
-      "title": "‘Warcraft’ Series Officially in the Works From ‘Fallout’ Team - Collider",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ1J0VkV2VHA3NXh1WjJWYUI3QnZFbmhTTXloYUtNZVdsbTZjQmVpTFptZW9fUW56eF9hVk9DZl9xeUs2dnR5Q0lnRFdxNlBFWS1veEZtV3BiZTk5T0NGdEJlMTFnckxCM1R1LUJZaXdEYzI3UGxnR0FWdC1QVkpHZ0dNVWlWQQ?oc=5",
-      "summary": "‘Warcraft’ Series Officially in the Works From ‘Fallout’ Team Collider",
-      "source": "https://collider.com",
-      "author": "https://collider.com",
-      "published": "2026-12-19T02:10:00+00:00",
-      "image": "",
-      "images": [],
-      "video_url": "",
-      "category": "community",
-      "game_modes": [
-        "retail"
-      ],
-      "event_date": null,
-      "credibility": "reported",
-      "is_rumor": false,
-      "reddit_score": 0,
-      "reddit_comments": 0,
-      "sources": [
-        "https://collider.com",
-        "https://www.yahoo.com"
-      ],
-      "source_count": 2,
-      "source_links": [
-        {
-          "source": "https://collider.com",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ1J0VkV2VHA3NXh1WjJWYUI3QnZFbmhTTXloYUtNZVdsbTZjQmVpTFptZW9fUW56eF9hVk9DZl9xeUs2dnR5Q0lnRFdxNlBFWS1veEZtV3BiZTk5T0NGdEJlMTFnckxCM1R1LUJZaXdEYzI3UGxnR0FWdC1QVkpHZ0dNVWlWQQ?oc=5"
-        },
-        {
-          "source": "https://www.yahoo.com",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLVBHTTk4V2pWU1V4eWQ0RHRvbFFrdFlsdkE0b1pZVWlDODZ5bzZ2UFhMT2phSDZvLS1SM2w5NkhuVmJUQU1tRGdiUldWME1PWUZVU0F2UjRRa200bUVzaUZTdWFsRlB0V082U3MwYktocWp1NUdIMXp5Z2x0WWFDZ3lvX2RSWVpGWnRocE1uU21mQ3hCM2VRUktWLVFYVEFBNzQ3SkNn?oc=5"
-        }
-      ],
-      "id": "72f00cfd1d5d",
-      "cluster_id": "72f00cfd1d5d",
-      "heat_score": 25,
+      "heat_score": 19,
       "heat_label": "steady"
     },
     {
@@ -5408,7 +5884,7 @@
       ],
       "id": "7f15c0b30f76",
       "cluster_id": "7f15c0b30f76",
-      "heat_score": 20,
+      "heat_score": 19,
       "heat_label": "steady"
     },
     {
@@ -5442,7 +5918,7 @@
       ],
       "id": "364faca71db7",
       "cluster_id": "364faca71db7",
-      "heat_score": 20,
+      "heat_score": 19,
       "heat_label": "steady"
     },
     {
@@ -5476,7 +5952,7 @@
       ],
       "id": "3ba2c2e9d2b6",
       "cluster_id": "3ba2c2e9d2b6",
-      "heat_score": 20,
+      "heat_score": 19,
       "heat_label": "steady"
     },
     {
@@ -5512,7 +5988,7 @@
       ],
       "id": "e70049cb82cf",
       "cluster_id": "e70049cb82cf",
-      "heat_score": 20,
+      "heat_score": 19,
       "heat_label": "steady"
     },
     {
@@ -5546,7 +6022,7 @@
       ],
       "id": "b062cef1e441",
       "cluster_id": "b062cef1e441",
-      "heat_score": 20,
+      "heat_score": 18,
       "heat_label": "steady"
     },
     {
@@ -5582,7 +6058,7 @@
       ],
       "id": "8e846b051295",
       "cluster_id": "8e846b051295",
-      "heat_score": 20,
+      "heat_score": 18,
       "heat_label": "steady"
     },
     {
@@ -5616,7 +6092,7 @@
       ],
       "id": "ee0ec6004879",
       "cluster_id": "ee0ec6004879",
-      "heat_score": 20,
+      "heat_score": 18,
       "heat_label": "steady"
     },
     {
@@ -5653,7 +6129,7 @@
       ],
       "id": "f2d9875775fb",
       "cluster_id": "f2d9875775fb",
-      "heat_score": 26,
+      "heat_score": 24,
       "heat_label": "steady"
     },
     {
@@ -5688,506 +6164,6 @@
       ],
       "id": "6c9971964ef2",
       "cluster_id": "6c9971964ef2",
-      "heat_score": 20,
-      "heat_label": "steady"
-    },
-    {
-      "title": "Inflexion Games is 'Back and Working on Nightingale', Releases New Big PTR Patch and Engine Upgrade - MMORPG.com",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOc1lwSEpqX1pvUjhFakthclAta2IzOE96UmxHcTRXbFVWZnJCN3hnYi03VXZQT3REZWJNSHdlTUc3V2tTZDIwUXNjQkVQNW41bkZaX3VnLUlNdWg4RkJCLTFGUEZlaDBCRURrWmZObjdXT2NoRkFKQWJVWmxnbWc1Y2NWdzRlMmRXdXhsSU1yTHRyYTE2SXdaMzRna3h3X0NXQVQ2RXpEMXNfek1JSTBtV0pGbzRQRUVGYkRCRmlRV3RtRzJ5cDBYSWpDWWRDTHpr0gHcAUFVX3lxTE0xMzI4cU1IU2dWTkM0VEx5ZzNncm0yamNzd285RThuMGpiYXJFRkJib3FURVAxMTRwbjB5VnZ3SHNmWEt4bjBWOHkwVURMcmhKVUtfVmpaRmVhN3JTLVJOVlJveFFvU2R4WTZmV0ZEVVJDbUVVSWNCMTRVUUFmbV9BVnVDSnkxanNPR1Y5VGNWUHBUN3ViakRJc28xWUk1UUVLd25sR1FybWMzdEJUQVJYY3ZkLURHdzBYQ0hHWUZhcFBJdUlxcTQtTEVCZGdheGctUkFyNFA1aU1mUW0?oc=5",
-      "summary": "Inflexion Games is 'Back and Working on Nightingale', Releases New Big PTR Patch and Engine Upgrade MMORPG.com",
-      "source": "https://www.mmorpg.com",
-      "author": "https://www.mmorpg.com",
-      "published": "2026-12-18T23:30:00+00:00",
-      "image": "",
-      "images": [],
-      "video_url": "",
-      "category": "update",
-      "game_modes": [
-        "retail"
-      ],
-      "event_date": null,
-      "credibility": "reported",
-      "is_rumor": false,
-      "reddit_score": 0,
-      "reddit_comments": 0,
-      "sources": [
-        "https://www.mmorpg.com"
-      ],
-      "source_count": 1,
-      "source_links": [
-        {
-          "source": "https://www.mmorpg.com",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOc1lwSEpqX1pvUjhFakthclAta2IzOE96UmxHcTRXbFVWZnJCN3hnYi03VXZQT3REZWJNSHdlTUc3V2tTZDIwUXNjQkVQNW41bkZaX3VnLUlNdWg4RkJCLTFGUEZlaDBCRURrWmZObjdXT2NoRkFKQWJVWmxnbWc1Y2NWdzRlMmRXdXhsSU1yTHRyYTE2SXdaMzRna3h3X0NXQVQ2RXpEMXNfek1JSTBtV0pGbzRQRUVGYkRCRmlRV3RtRzJ5cDBYSWpDWWRDTHpr0gHcAUFVX3lxTE0xMzI4cU1IU2dWTkM0VEx5ZzNncm0yamNzd285RThuMGpiYXJFRkJib3FURVAxMTRwbjB5VnZ3SHNmWEt4bjBWOHkwVURMcmhKVUtfVmpaRmVhN3JTLVJOVlJveFFvU2R4WTZmV0ZEVVJDbUVVSWNCMTRVUUFmbV9BVnVDSnkxanNPR1Y5VGNWUHBUN3ViakRJc28xWUk1UUVLd25sR1FybWMzdEJUQVJYY3ZkLURHdzBYQ0hHWUZhcFBJdUlxcTQtTEVCZGdheGctUkFyNFA1aU1mUW0?oc=5"
-        }
-      ],
-      "id": "471011890aba",
-      "cluster_id": "471011890aba",
-      "heat_score": 22,
-      "heat_label": "steady"
-    },
-    {
-      "title": "World of Warcraft: Forever Hotfix Is Now Live With 2 New Cosmetics - OpenCritic",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORHk2dk1UbTQzdE0xaTM0akRMREV6YVE2emFGTW1GdjRjNEtVaFkzMWEwZTlPNENCWkZrT3dUNkxkSG5pT0EwX19KWGhhOW14Vks5OFFqckxaa29DbWoyZVE1X1BkVXZsQzBHYy0xM2xzVjZJendJenVWN0JmZHJoTERLbWc2eTF1WTE4ZFIybFhLbDFjT3pXUFA3d2otOGcy?oc=5",
-      "summary": "World of Warcraft: Forever Hotfix Is Now Live With 2 New Cosmetics OpenCritic",
-      "source": "https://opencritic.com",
-      "author": "https://opencritic.com",
-      "published": "2026-12-18T23:29:24+00:00",
-      "image": "",
-      "images": [],
-      "video_url": "",
-      "category": "update",
-      "game_modes": [
-        "retail"
-      ],
-      "event_date": null,
-      "credibility": "reported",
-      "is_rumor": false,
-      "reddit_score": 0,
-      "reddit_comments": 0,
-      "sources": [
-        "https://opencritic.com",
-        "https://gamerant.com"
-      ],
-      "source_count": 2,
-      "source_links": [
-        {
-          "source": "https://opencritic.com",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORHk2dk1UbTQzdE0xaTM0akRMREV6YVE2emFGTW1GdjRjNEtVaFkzMWEwZTlPNENCWkZrT3dUNkxkSG5pT0EwX19KWGhhOW14Vks5OFFqckxaa29DbWoyZVE1X1BkVXZsQzBHYy0xM2xzVjZJendJenVWN0JmZHJoTERLbWc2eTF1WTE4ZFIybFhLbDFjT3pXUFA3d2otOGcy?oc=5"
-        },
-        {
-          "source": "https://gamerant.com",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY3h1YVFPekpoTUlpdEdhNHRVWTdkUFhwbGFoalREVWlINm4tbGM4Ui0ydVAwbG9EZ0JGdktEbkE3bm9BWDBLVnRiRWN6TmFORHc1bHdGalFTMXM4ZDBqODZrcW9pdXcxaV9kMjM5YTBHd3R5dVloU09xSFR0TGtsSg?oc=5"
-        }
-      ],
-      "id": "ded19ca2e1cd",
-      "cluster_id": "ded19ca2e1cd",
-      "heat_score": 24,
-      "heat_label": "steady"
-    },
-    {
-      "title": "WoW Holiday Build-a-Bundle: Pick Your Ride, Pick Your Pals",
-      "url": "https://www.mmo-champion.com/content/14800-WoW-Holiday-Build-a-Bundle-Pick-Your-Ride-Pick-Your-Pals",
-      "summary": "WoW Holiday Build-a-Bundle: Pick Your Ride, Pick Your Pals Originally Posted by Blizzard ( Blue Tracker / Official Forums ) The Holiday Build-a-Bundle in the World of Warcraft in-game shop is available now through January 5*! Looking for your next trusty ride or a new companion for the road? Mix and match mounts and pets from the in-game shop to create your own World of Warcraft Holiday Build-a-Bundle**. Choose any combination of four adventurous companions from nine selected options to create a collection that’s uniquely yours. Already have too many of the available options to build a full bundle? No worries; all mounts and pets included in this offer are also available individually. This is an in-game shop-only offer—log in, make your picks, and set out to explore the wilds of Azeroth***. Available Mounts Gargantuan Grrloc Ginormous Grrloc Gleaming Moonbeast Grinning Reaver Telix the Stormhorn Warforged Nightmare Winged Guardian Available Pets Guardian Cub Nibbles *Offer ends January 6, 2027 at 10:00 am PDT/ 18:00 GMT **Only available on WoW® Modern realms ***Requires a World of Warcraft® Subscription or Game Time",
-      "source": "MMO-Champion",
-      "author": "MMO-Champion",
-      "published": "2026-12-18T23:01:00+00:00",
-      "image": "https://media.mmo-champion.com/images/news/2026/december/thumb/holidayBuildABundleMountsAndPets00.png",
-      "images": [
-        "https://media.mmo-champion.com/images/news/2026/december/thumb/holidayBuildABundleMountsAndPets00.png",
-        "https://media.mmo-champion.com/images/news/2026/december/thumb/holidayBuildABundleMountsAndPets01.png",
-        "https://media.mmo-champion.com/images/news/2026/december/thumb/holidayBuildABundleMountsAndPets02.png",
-        "https://media.mmo-champion.com/images/news/2026/december/thumb/holidayBuildABundleMountsAndPets03.png",
-        "https://media.mmo-champion.com/images/news/2026/december/thumb/holidayBuildABundleMountsAndPets04.png",
-        "https://media.mmo-champion.com/images/news/2026/december/thumb/holidayBuildABundleMountsAndPets05.png",
-        "https://media.mmo-champion.com/images/news/2026/december/thumb/holidayBuildABundleMountsAndPets06.png",
-        "https://media.mmo-champion.com/images/news/2026/december/thumb/holidayBuildABundleMountsAndPets07.png"
-      ],
-      "video_url": "",
-      "category": "community",
-      "game_modes": [
-        "retail"
-      ],
-      "event_date": null,
-      "credibility": "reported",
-      "is_rumor": false,
-      "reddit_score": 0,
-      "reddit_comments": 0,
-      "sources": [
-        "MMO-Champion"
-      ],
-      "source_count": 1,
-      "source_links": [
-        {
-          "source": "MMO-Champion",
-          "url": "https://www.mmo-champion.com/content/14800-WoW-Holiday-Build-a-Bundle-Pick-Your-Ride-Pick-Your-Pals"
-        }
-      ],
-      "id": "733655b6db81",
-      "cluster_id": "733655b6db81",
-      "heat_score": 21,
-      "heat_label": "steady"
-    },
-    {
-      "title": "New Red Eye Customization Available for Blood Elves in Patch 12.2",
-      "url": "https://www.wowhead.com/news=384229/new-red-eye-customization-available-for-blood-elves-in-patch-12-2",
-      "summary": "New Red Eye customizations are available for Blood Elves in Patch 12.2 that aren't tied to the Dark Ranger customization! Continue reading »",
-      "source": "Wowhead",
-      "author": "Wowhead",
-      "published": "2026-12-18T22:45:07+00:00",
-      "image": "https://wow.zamimg.com/uploads/blog/images/56480-new-red-eye-customization-available-for-blood-elves-in-patch-12-2.jpg",
-      "images": [
-        "https://wow.zamimg.com/uploads/blog/images/56480-new-red-eye-customization-available-for-blood-elves-in-patch-12-2.jpg"
-      ],
-      "video_url": "",
-      "category": "update",
-      "game_modes": [
-        "retail"
-      ],
-      "event_date": null,
-      "credibility": "reported",
-      "is_rumor": false,
-      "reddit_score": 0,
-      "reddit_comments": 0,
-      "sources": [
-        "Wowhead"
-      ],
-      "source_count": 1,
-      "source_links": [
-        {
-          "source": "Wowhead",
-          "url": "https://www.wowhead.com/news=384229/new-red-eye-customization-available-for-blood-elves-in-patch-12-2"
-        }
-      ],
-      "id": "f7dc3e0d110c",
-      "cluster_id": "f7dc3e0d110c",
-      "heat_score": 21,
-      "heat_label": "steady"
-    },
-    {
-      "title": "Latest Items Discovered in WoW: Forever - More Barrow Deeps Raid Drops",
-      "url": "https://www.wowhead.com/news=384295/latest-items-discovered-in-wow-forever-more-barrow-deeps-raid-drops",
-      "summary": "Here are all the recent items that have been discovered from the raids, including an item that doubles healing power after standing still for 5 seconds! Continue reading »",
-      "source": "Wowhead",
-      "author": "Wowhead",
-      "published": "2026-12-18T22:15:31+00:00",
-      "image": "https://wow.zamimg.com/uploads/blog/images/56537-latest-items-discovered-in-wow-forever-more-barrow-deeps-raid-drops.png",
-      "images": [
-        "https://wow.zamimg.com/uploads/blog/images/56537-latest-items-discovered-in-wow-forever-more-barrow-deeps-raid-drops.png"
-      ],
-      "video_url": "",
-      "category": "community",
-      "game_modes": [
-        "retail"
-      ],
-      "event_date": null,
-      "credibility": "reported",
-      "is_rumor": false,
-      "reddit_score": 0,
-      "reddit_comments": 0,
-      "sources": [
-        "Wowhead"
-      ],
-      "source_count": 1,
-      "source_links": [
-        {
-          "source": "Wowhead",
-          "url": "https://www.wowhead.com/news=384295/latest-items-discovered-in-wow-forever-more-barrow-deeps-raid-drops"
-        }
-      ],
-      "id": "d95b4f6a831b",
-      "cluster_id": "d95b4f6a831b",
-      "heat_score": 21,
-      "heat_label": "steady"
-    },
-    {
-      "title": "Get Ready for Hearthstone Esports in 2027! - Blizzard Entertainment",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVVg5ZlM4bTk1SXoxZ0JfZ3YxWFBBbjVaSGVCOFlOSWVHZUtZdWJFWUx0ZVZ4VGlQeHE3a0w3RmFtdEJLQkZJQzZwOWx1Q0s3Y29LX0hicGNwVXd0aGRMRG1VWmFyME5wQUJwT2ppUG5EbFRmQnQwaERLUmhzXzg3SEdsX3VQbGhFLU84ZEtBcHpUek14TDI2LTNn?oc=5",
-      "summary": "Get Ready for Hearthstone Esports in 2027! Blizzard Entertainment",
-      "source": "https://hearthstone.blizzard.com",
-      "author": "https://hearthstone.blizzard.com",
-      "published": "2026-12-18T22:11:55+00:00",
-      "image": "",
-      "images": [],
-      "video_url": "",
-      "category": "community",
-      "game_modes": [
-        "esports",
-        "retail"
-      ],
-      "event_date": null,
-      "credibility": "reported",
-      "is_rumor": false,
-      "reddit_score": 0,
-      "reddit_comments": 0,
-      "sources": [
-        "https://hearthstone.blizzard.com"
-      ],
-      "source_count": 1,
-      "source_links": [
-        {
-          "source": "https://hearthstone.blizzard.com",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVVg5ZlM4bTk1SXoxZ0JfZ3YxWFBBbjVaSGVCOFlOSWVHZUtZdWJFWUx0ZVZ4VGlQeHE3a0w3RmFtdEJLQkZJQzZwOWx1Q0s3Y29LX0hicGNwVXd0aGRMRG1VWmFyME5wQUJwT2ppUG5EbFRmQnQwaERLUmhzXzg3SEdsX3VQbGhFLU84ZEtBcHpUek14TDI2LTNn?oc=5"
-        }
-      ],
-      "id": "bb888970b496",
-      "cluster_id": "bb888970b496",
-      "heat_score": 19,
-      "heat_label": "steady"
-    },
-    {
-      "title": "Another Secret Quest Chain Discovered in WoW: Forever",
-      "url": "https://www.wowhead.com/news=384301/another-secret-quest-chain-discovered-in-wow-forever",
-      "summary": "The Secret Finding Discord has discovered another secret quest chain in WoW: Forever, this time leading players into the Barrow Deeps for an all-new Glaive! Continue reading »",
-      "source": "Wowhead",
-      "author": "Wowhead",
-      "published": "2026-12-18T22:08:31+00:00",
-      "image": "https://wow.zamimg.com/uploads/blog/images/56545-another-secret-quest-chain-discovered-in-wow-forever.png",
-      "images": [
-        "https://wow.zamimg.com/uploads/blog/images/56545-another-secret-quest-chain-discovered-in-wow-forever.png"
-      ],
-      "video_url": "",
-      "category": "community",
-      "game_modes": [
-        "lore",
-        "retail"
-      ],
-      "event_date": null,
-      "credibility": "reported",
-      "is_rumor": false,
-      "reddit_score": 0,
-      "reddit_comments": 0,
-      "sources": [
-        "Wowhead"
-      ],
-      "source_count": 1,
-      "source_links": [
-        {
-          "source": "Wowhead",
-          "url": "https://www.wowhead.com/news=384301/another-secret-quest-chain-discovered-in-wow-forever"
-        }
-      ],
-      "id": "92cfa7190581",
-      "cluster_id": "92cfa7190581",
-      "heat_score": 19,
-      "heat_label": "steady"
-    },
-    {
-      "title": "Raid Progression in World of Warcraft: From the First Normal Clear to Ahead of the Curve - Tech Guide",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb0hoYXd1ejBTOHhLWnNXaEtCREI4WmtUUGtudEdiaXhCdkFRamxaVDQ2QXB2ZkJIQWlzWnRSanNpZnlVbW1zSUtVYTROZDhWQjRhVUFlSmFBNkxTYlRDSmtJSWdxQ3B4MEpFcnQtazBVM2lyb1lFQ0pJcVBwZzhNekV3MENISl9CT0JkLU8tQXZoSWZmNUE1a0VMVjhsRDdCS2FhUlM0N1NvWWRnXzBNOEFRa085TVJfZzVneXAyS1ZPVm03Z1F4djhGU3c1MDFZazF3?oc=5",
-      "summary": "Raid Progression in World of Warcraft: From the First Normal Clear to Ahead of the Curve Tech Guide",
-      "source": "https://www.techguide.com.au",
-      "author": "https://www.techguide.com.au",
-      "published": "2026-12-18T21:44:58+00:00",
-      "image": "",
-      "images": [],
-      "video_url": "",
-      "category": "community",
-      "game_modes": [
-        "retail"
-      ],
-      "event_date": null,
-      "credibility": "reported",
-      "is_rumor": false,
-      "reddit_score": 0,
-      "reddit_comments": 0,
-      "sources": [
-        "https://www.techguide.com.au"
-      ],
-      "source_count": 1,
-      "source_links": [
-        {
-          "source": "https://www.techguide.com.au",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb0hoYXd1ejBTOHhLWnNXaEtCREI4WmtUUGtudEdiaXhCdkFRamxaVDQ2QXB2ZkJIQWlzWnRSanNpZnlVbW1zSUtVYTROZDhWQjRhVUFlSmFBNkxTYlRDSmtJSWdxQ3B4MEpFcnQtazBVM2lyb1lFQ0pJcVBwZzhNekV3MENISl9CT0JkLU8tQXZoSWZmNUE1a0VMVjhsRDdCS2FhUlM0N1NvWWRnXzBNOEFRa085TVJfZzVneXAyS1ZPVm03Z1F4djhGU3c1MDFZazF3?oc=5"
-        }
-      ],
-      "id": "313ce1c688d4",
-      "cluster_id": "313ce1c688d4",
-      "heat_score": 21,
-      "heat_label": "steady"
-    },
-    {
-      "title": "World of Warcraft - Kotaku",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sYjRzMURra2dUT3BLWGdJT3hpMVBRVnBxVFRxREdhMC1DcnoxcmtpQnMwT3dBbnp0ZFRCMWpQUDRSX00wa0sxRkMtN2oyQ2wxbU1kU1pEb2JmLWRNOG0tUDZMdw?oc=5",
-      "summary": "World of Warcraft Kotaku",
-      "source": "https://kotaku.com",
-      "author": "https://kotaku.com",
-      "published": "2026-12-18T21:36:01+00:00",
-      "image": "",
-      "images": [],
-      "video_url": "",
-      "category": "community",
-      "game_modes": [
-        "retail"
-      ],
-      "event_date": null,
-      "credibility": "reported",
-      "is_rumor": false,
-      "reddit_score": 0,
-      "reddit_comments": 0,
-      "sources": [
-        "https://kotaku.com"
-      ],
-      "source_count": 1,
-      "source_links": [
-        {
-          "source": "https://kotaku.com",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sYjRzMURra2dUT3BLWGdJT3hpMVBRVnBxVFRxREdhMC1DcnoxcmtpQnMwT3dBbnp0ZFRCMWpQUDRSX00wa0sxRkMtN2oyQ2wxbU1kU1pEb2JmLWRNOG0tUDZMdw?oc=5"
-        }
-      ],
-      "id": "97d0d2d0ace4",
-      "cluster_id": "97d0d2d0ace4",
-      "heat_score": 19,
-      "heat_label": "steady"
-    },
-    {
-      "title": "Sodapoppin explains why WoW Classic is going to be “so boring” - Dexerto",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR01SMDI4Z0c2Q0g1dTk0ajZDS3lZUmRlSFpIeW15NkxwRTBPV1lkVzBocW5Rcm1OcnEyU2hkb2dsS3E5ZkRzTlUwWElaVURlNC1VbW9FVkZnNl9pNDZuZUJpVlBMVU1rMmtUUWhwaGVDY296ZTNsMHlZbWZyZU1JY2EzQks2NkpjYW90eQ?oc=5",
-      "summary": "Sodapoppin explains why WoW Classic is going to be “so boring” Dexerto",
-      "source": "https://www.dexerto.com",
-      "author": "https://www.dexerto.com",
-      "published": "2026-12-18T21:13:04+00:00",
-      "image": "",
-      "images": [],
-      "video_url": "",
-      "category": "community",
-      "game_modes": [
-        "classic"
-      ],
-      "event_date": null,
-      "credibility": "reported",
-      "is_rumor": false,
-      "reddit_score": 0,
-      "reddit_comments": 0,
-      "sources": [
-        "https://www.dexerto.com"
-      ],
-      "source_count": 1,
-      "source_links": [
-        {
-          "source": "https://www.dexerto.com",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR01SMDI4Z0c2Q0g1dTk0ajZDS3lZUmRlSFpIeW15NkxwRTBPV1lkVzBocW5Rcm1OcnEyU2hkb2dsS3E5ZkRzTlUwWElaVURlNC1VbW9FVkZnNl9pNDZuZUJpVlBMVU1rMmtUUWhwaGVDY296ZTNsMHlZbWZyZU1JY2EzQks2NkpjYW90eQ?oc=5"
-        }
-      ],
-      "id": "88f89dfae0e4",
-      "cluster_id": "88f89dfae0e4",
-      "heat_score": 21,
-      "heat_label": "steady"
-    },
-    {
-      "title": "Twitch's incoming CEO Stephen Gillett learns about gifted subscriptions during World of Warcraft stream w - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQLUExZzlVYmpNNE9hTG0tdkllcnB5eC1Na2hnakd3Yk1FZGVrSGtrY01weXllN2ZqdmVTUk55cnR2M0pZbEItZUd3bW5wTmhUSWtjWmZhZkM4OGdPVmVEdjZrQ1VyenZ5czFuOTFIdEhQY2VGMGxhdzI4SXh5dkxfQ3E4SDduV2phbDF2MDI0dUVfeVkxdHFxbV9rZHhTTUowS3JxbmhPOXRkSHh6aWVhamZ0MDBfcEExUlNYRkdQYmJTMmVCd2MxdlFPWnFBQW12YzZsblZGMkt6SHlwMkw2eE4yR2t5U21pWHE3SGUxMVZTSlJTa3RiY2U4Vmx5M2IybEt4am1telNxWmx3LVFKb050WHRhOTdJaFVqSGpn0gGjAkFVX3lxTE4tYnpOWElvbUNYejRSZWwyOXJtTHVMYkJKQWUzUV9USVR0eENJbEhjNHJMRVZwNmtLSGZPeDhkcGdpb3FDLVRNUHRJT2FkblNiVUhac0ZkRmZleElSOVg4ZlBvb3VuU3Ezc0pVcGlFVkw1enVqeGFOR3pIZ2hHR0hUdEc2WnRPcE00TGdJNGVlc3JJQUhRMlhaZzRKSk5WMURsUHhHbDdpSFk3Q2dUb3FiSXpiT2Ftb0NjS3dTelVNZkF2ZDloWWhyeHhha3NsQWxSMkNPVFhPMTZGVjE5WDB2anFYTExINU1TZV9hSXo5Mkp6ZWVTb05Pd2dtZVVGV2hRQk0tbWQxellNQ2ViRENpV0FSZXhGTXZSXzdhTDR6bExIdw?oc=5",
-      "summary": "Twitch's incoming CEO Stephen Gillett learns about gifted subscriptions during World of Warcraft stream w The Times of India",
-      "source": "https://timesofindia.indiatimes.com",
-      "author": "https://timesofindia.indiatimes.com",
-      "published": "2026-12-18T20:40:00+00:00",
-      "image": "",
-      "images": [],
-      "video_url": "",
-      "category": "community",
-      "game_modes": [
-        "retail"
-      ],
-      "event_date": null,
-      "credibility": "reported",
-      "is_rumor": false,
-      "reddit_score": 0,
-      "reddit_comments": 0,
-      "sources": [
-        "https://timesofindia.indiatimes.com"
-      ],
-      "source_count": 1,
-      "source_links": [
-        {
-          "source": "https://timesofindia.indiatimes.com",
-          "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQLUExZzlVYmpNNE9hTG0tdkllcnB5eC1Na2hnakd3Yk1FZGVrSGtrY01weXllN2ZqdmVTUk55cnR2M0pZbEItZUd3bW5wTmhUSWtjWmZhZkM4OGdPVmVEdjZrQ1VyenZ5czFuOTFIdEhQY2VGMGxhdzI4SXh5dkxfQ3E4SDduV2phbDF2MDI0dUVfeVkxdHFxbV9rZHhTTUowS3JxbmhPOXRkSHh6aWVhamZ0MDBfcEExUlNYRkdQYmJTMmVCd2MxdlFPWnFBQW12YzZsblZGMkt6SHlwMkw2eE4yR2t5U21pWHE3SGUxMVZTSlJTa3RiY2U4Vmx5M2IybEt4am1telNxWmx3LVFKb050WHRhOTdJaFVqSGpn0gGjAkFVX3lxTE4tYnpOWElvbUNYejRSZWwyOXJtTHVMYkJKQWUzUV9USVR0eENJbEhjNHJMRVZwNmtLSGZPeDhkcGdpb3FDLVRNUHRJT2FkblNiVUhac0ZkRmZleElSOVg4ZlBvb3VuU3Ezc0pVcGlFVkw1enVqeGFOR3pIZ2hHR0hUdEc2WnRPcE00TGdJNGVlc3JJQUhRMlhaZzRKSk5WMURsUHhHbDdpSFk3Q2dUb3FiSXpiT2Ftb0NjS3dTelVNZkF2ZDloWWhyeHhha3NsQWxSMkNPVFhPMTZGVjE5WDB2anFYTExINU1TZV9hSXo5Mkp6ZWVTb05Pd2dtZVVGV2hRQk0tbWQxellNQ2ViRENpV0FSZXhGTXZSXzdhTDR6bExIdw?oc=5"
-        }
-      ],
-      "id": "8a29e29cbb81",
-      "cluster_id": "8a29e29cbb81",
-      "heat_score": 19,
-      "heat_label": "steady"
-    },
-    {
-      "title": "New WoW: Forever Update Released for December 18th – Here Are All of the Changes - ComicBook.com",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeUtDNGtLNzFoeTlTamdJZFktV1dQWnJWTUM5WVVYUGlyQlM1MFY2Qzd6TVhGRFJMaWdjTTNmbEwzZVhsMEkyZzNjMS15ZDNTOGJ0V0xXNjNkcVUySUlrbG5zdVlNNDVScnhISVkyQ1JIaXp0azl2UVl0dE5nLUg2SzB5OA?oc=5",
-      "summary": "New WoW: Forever Update Released for December 18th – Here Are All of the Changes ComicBook.com",
-      "source": "https://comicbook.com",
-      "author": "https://comicbook.com",
-      "published": "2026-12-18T20:32:36+00:00",
-      "image": "",
-      "images": [],
-      "video_url": "",
-      "category": "update",
-      "game_modes": [
-        "retail"
-      ],
-      "event_date": null,
-      "credibility": "reported",
-      "is_rumor": false,
-      "reddit_score": 0,
-      "reddit_comments": 0,
-      "sources": [
-        "https://comicbook.com"
-      ],
-      "source_count": 1,
-      "source_links": [
-        {
-          "source": "https://comicbook.com",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeUtDNGtLNzFoeTlTamdJZFktV1dQWnJWTUM5WVVYUGlyQlM1MFY2Qzd6TVhGRFJMaWdjTTNmbEwzZVhsMEkyZzNjMS15ZDNTOGJ0V0xXNjNkcVUySUlrbG5zdVlNNDVScnhISVkyQ1JIaXp0azl2UVl0dE5nLUg2SzB5OA?oc=5"
-        }
-      ],
-      "id": "c5a0fdbc3363",
-      "cluster_id": "c5a0fdbc3363",
-      "heat_score": 19,
-      "heat_label": "steady"
-    },
-    {
-      "title": "Valorant Ranked changes announced for patch 2.03: AFK penalties, Act rewards change, more - Dexerto",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZFlFR1Z0RWFYT0l3MnhwaVdmZHlPNVZmY1lvX1B3YjBoVHNtYXpnX2kyVGVHOXZ0Z3R5VDN2ZERpT1A0QnhEeVdsUFdJdDdJZGo0ZFg4dkJVMlJJbUk0aHJUSzJKQUtUYVB3Q0lQeEE1UUJLUU5pay1CUWtiRmg2aHY1MWhtUUEwckt1TzJUWnJqcnFid1pOLXhXXzIxMXRoeUxlcTBMOHQ2SzZEWF8wMTZNRFBBZzktQzVtbXcxQjE3ekJ1ZlJB?oc=5",
-      "summary": "Valorant Ranked changes announced for patch 2.03: AFK penalties, Act rewards change, more Dexerto",
-      "source": "https://www.dexerto.com",
-      "author": "https://www.dexerto.com",
-      "published": "2026-12-18T19:43:42+00:00",
-      "image": "",
-      "images": [],
-      "video_url": "",
-      "category": "update",
-      "game_modes": [
-        "retail"
-      ],
-      "event_date": null,
-      "credibility": "reported",
-      "is_rumor": false,
-      "reddit_score": 0,
-      "reddit_comments": 0,
-      "sources": [
-        "https://www.dexerto.com"
-      ],
-      "source_count": 1,
-      "source_links": [
-        {
-          "source": "https://www.dexerto.com",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZFlFR1Z0RWFYT0l3MnhwaVdmZHlPNVZmY1lvX1B3YjBoVHNtYXpnX2kyVGVHOXZ0Z3R5VDN2ZERpT1A0QnhEeVdsUFdJdDdJZGo0ZFg4dkJVMlJJbUk0aHJUSzJKQUtUYVB3Q0lQeEE1UUJLUU5pay1CUWtiRmg2aHY1MWhtUUEwckt1TzJUWnJqcnFid1pOLXhXXzIxMXRoeUxlcTBMOHQ2SzZEWF8wMTZNRFBBZzktQzVtbXcxQjE3ekJ1ZlJB?oc=5"
-        }
-      ],
-      "id": "603f2ca0963a",
-      "cluster_id": "603f2ca0963a",
-      "heat_score": 20,
-      "heat_label": "steady"
-    },
-    {
-      "title": "[FIXED] NA Auction House Suddenly Disabled in WoW: Forever",
-      "url": "https://www.wowhead.com/news=384304/auction-house-disabled-in-wow-forever",
-      "summary": "The Auction House is currently closed on NA servers in WoW: Forever and players are unable to purchase or sell items. Continue reading »",
-      "source": "Wowhead",
-      "author": "Wowhead",
-      "published": "2026-12-18T19:09:48+00:00",
-      "image": "https://wow.zamimg.com/uploads/blog/images/56544-auction-house-disabled-in-wow-forever.png",
-      "images": [
-        "https://wow.zamimg.com/uploads/blog/images/56544-auction-house-disabled-in-wow-forever.png"
-      ],
-      "video_url": "",
-      "category": "community",
-      "game_modes": [
-        "retail"
-      ],
-      "event_date": null,
-      "credibility": "reported",
-      "is_rumor": false,
-      "reddit_score": 0,
-      "reddit_comments": 0,
-      "sources": [
-        "Wowhead"
-      ],
-      "source_count": 1,
-      "source_links": [
-        {
-          "source": "Wowhead",
-          "url": "https://www.wowhead.com/news=384304/auction-house-disabled-in-wow-forever"
-        }
-      ],
-      "id": "7fb05ce170cd",
-      "cluster_id": "7fb05ce170cd",
       "heat_score": 18,
       "heat_label": "steady"
     }
